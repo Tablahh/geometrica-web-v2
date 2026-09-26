@@ -2,16 +2,50 @@
 import Layout from '../layouts/Layout.astro';
 import DocumentList from '../components/DocumentList.astro';
 import { industrialDocuments } from '../data/documents';
-const areas = [
-  { n: '01', title: 'Prefactibilidad', text: 'Evaluación inicial del proyecto, las necesidades de operación y las condiciones del lugar antes de diseñar.' },
-  { n: '02', title: 'Diseño de instalaciones', text: 'Organización de áreas productivas, circulaciones y requerimientos técnicos según el proceso.' },
-  { n: '03', title: 'Adecuación y construcción', text: 'Intervenciones para adaptar instalaciones existentes o desarrollar nuevos espacios productivos.' },
+
+const process = [
+  { n: '01', title: 'Entender antes de invertir', detail: 'Requerimientos de usuario, capacidad, superficies, accesos y condiciones del terreno. La prefactibilidad permite decidir qué necesita la planta antes de comprometer el diseño.', href: '/docs/prefactibilidad-geometrica-industrial.pdf', link: 'Ver prefactibilidad' },
+  { n: '02', title: 'Diseñar alrededor del flujo', detail: 'Distribución de áreas, recorridos de personal y materiales, acabados y esquemas de instalaciones. Cada decisión responde al proceso que funcionará dentro.', href: '/docs/diseno-geometrica-industrial.pdf', link: 'Ver proceso de diseño' },
+  { n: '03', title: 'Construir para controlar', detail: 'Salas limpias, panelería, puertas técnicas, climatización, filtración y presión diferencial según las condiciones de cada proyecto.', href: '/docs/portafolio-geometrica-industrial.pdf', link: 'Ver soluciones industriales' },
+  { n: '04', title: 'Mantener la operación', detail: 'Adecuación de plantas existentes y mantenimiento de infraestructura, instalaciones y acabados para ambientes controlados.', href: '/docs/portafolio-geometrica-industrial.pdf', link: 'Ver portafolio Industrial' },
 ];
 ---
-<Layout title="Geométrica Industrial" description="División Industrial de Geométrica: prefactibilidad, diseño y adecuación de instalaciones productivas.">
-  <section class="page-banner page-banner-plan page-banner-industrial"><img class="page-banner-drawing" src="/images/plano-industrial.svg" alt="" /><div class="page-width"><p class="eyebrow">División Industrial</p><h1>Espacios para<br />producir con criterio.</h1></div></section>
-  <section class="content-section page-width industrial-intro-grid"><div><div class="industrial-logo-lockup"><img class="industrial-logo" src="/images/logo-industrial-limpio.png" alt="Geométrica Industrial" /></div></div><div class="page-copy"><p class="eyebrow">Una práctica especializada</p><h2>Del proceso al espacio.</h2><p>Geométrica Industrial trabaja en proyectos de plantas, laboratorios y ambientes controlados. Cada intervención parte del proceso que alojará el edificio: sus flujos, condiciones de operación y necesidades de mantenimiento.</p><p>La división reúne estudios iniciales, diseño y adecuación de infraestructura. El alcance concreto se define para cada proyecto.</p></div></section>
-  <section class="plan-detail-band plan-detail-band-short"><img src="/images/plano-industrial.svg" alt="Esquema ilustrativo de espacios e instalaciones industriales" loading="lazy" /><div class="plan-detail-caption page-width"><span>Primero el proceso.<br />Luego el espacio.</span><small>Geométrica Industrial / Esquema de planta</small></div></section>
-  <section class="industrial-services"><div class="page-width"><p class="eyebrow">Áreas de trabajo</p><h2>Diseñar para la operación.</h2><div class="industrial-service-grid">{areas.map((area) => <article class="scroll-reveal"><span>{area.n}</span><h3>{area.title}</h3><p>{area.text}</p></article>)}</div><div class="ally-box"><p class="eyebrow">Alianza estratégica</p><h2>Construhigiénica</h2><p>La colaboración con Construhigiénica amplía la capacidad técnica para proyectos de infraestructura higiénica e industrial. Puedes conocer directamente su trabajo y sus soluciones.</p><a class="arrow-link" href="https://construhigienica.com/" target="_blank" rel="noopener noreferrer">Visitar Construhigiénica <span aria-hidden="true">↗</span></a></div></div></section>
-  <section class="documents-section"><div class="page-width"><p class="eyebrow">Documentación Industrial</p><h2>Explora los alcances<br />de esta división.</h2><DocumentList documents={industrialDocuments} /></div></section>
+<Layout title="Geométrica Industrial" description="Prefactibilidad, diseño higiénico, construcción y mantenimiento de plantas, laboratorios y ambientes controlados en Ecuador.">
+  <section class="industrial-hero">
+    <div class="industrial-hero-copy">
+      <p class="industrial-kicker">Geométrica / División Industrial</p>
+      <h1>El espacio<br />responde<br /><em>al proceso.</em></h1>
+      <p>Plantas industriales, laboratorios y salas limpias. Estudiamos cómo se mueve la operación antes de definir sus espacios e instalaciones.</p>
+      <a class="industrial-action" href="/contacto/">Conversemos de tu proyecto <span aria-hidden="true">↗</span></a>
+      <div class="industrial-hero-foot">Prefactibilidad <span>／</span> Diseño higiénico <span>／</span> Ejecución</div>
+    </div>
+    <figure class="industrial-hero-visual">
+      <img src="/industrial/circulacion-controlada.jpg" alt="Circulación y puertas técnicas de un ambiente controlado, fotografía del portafolio Industrial" fetchpriority="high" />
+      <figcaption>01 / Ambientes controlados<br />Archivo Industrial</figcaption>
+    </figure>
+  </section>
+
+  <section class="industrial-thesis page-width">
+    <div><p class="industrial-kicker">La forma sigue a la operación</p><img class="industrial-identity-logo" src="/images/logo-industrial-limpio.png" alt="Logo original de Geométrica Industrial" loading="lazy" /></div>
+    <div><h2>Una planta no se define por su fachada.</h2><p>Se define por el producto que recibe, las personas que trabajan en ella, los equipos que necesita y las condiciones que debe mantener. Con esa información trazamos áreas, circulaciones e instalaciones.</p></div>
+  </section>
+
+  <section class="industrial-sectors">
+    <div class="page-width"><p class="industrial-kicker">Sectores de aplicación</p><div class="industrial-sector-list"><span>Farmacéutica</span><span>Alimentos</span><span>Cosmética</span><span>Laboratorios</span><span>Dispositivos médicos</span></div></div>
+  </section>
+
+  <section class="industrial-process">
+    <div class="page-width"><div class="industrial-process-heading"><p class="industrial-kicker">Nuestro alcance</p><h2>Del primer dato a la instalación en marcha.</h2></div>
+      <div class="industrial-process-list">{process.map((step) => <article class="industrial-process-row"><span class="industrial-process-number">{step.n}</span><h3>{step.title}</h3><div><p>{step.detail}</p><a href={step.href} target="_blank" rel="noopener noreferrer">{step.link} <span aria-hidden="true">↗</span></a></div></article>)}</div>
+    </div>
+  </section>
+
+  <section class="industrial-photo-story">
+    <div class="industrial-photo-story-image"><img src="/industrial/area-de-proceso.jpg" alt="Área de producción con equipos dentro de un ambiente controlado, del portafolio Industrial" loading="lazy" /></div>
+    <div class="industrial-photo-story-copy"><p class="industrial-kicker">Áreas de proceso</p><h2>Lo que no se ve también se diseña.</h2><p>Detrás de un área controlada hay decisiones sobre filtración, presión, temperatura, limpieza y mantenimiento. El diseño coordina esos sistemas con el uso diario del espacio.</p><span>02 / Portafolio Industrial</span></div>
+  </section>
+
+  <section class="industrial-partner"><div class="page-width industrial-partner-grid"><p class="industrial-kicker">Representación en Ecuador</p><div><p class="industrial-partner-name">Construhigiénica</p><h2>Experiencia especializada que llega al proyecto local.</h2><p>Geométrica trabaja junto a Construhigiénica en soluciones para infraestructura higiénica y ambientes controlados. El alcance se ajusta a los requerimientos de cada operación.</p><a class="industrial-action industrial-action-outline" href="https://construhigienica.com/" target="_blank" rel="noopener noreferrer">Conocer Construhigiénica <span aria-hidden="true">↗</span></a></div></div></section>
+
+  <section class="documents-section industrial-documents"><div class="page-width"><p class="industrial-kicker">Documentación Industrial</p><h2>El detalle está<br />en los documentos.</h2><DocumentList documents={industrialDocuments} /></div></section>
 </Layout>

@@ -2,6 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
+import '../styles/refinement.css';
 
 interface Props {
   title: string;
@@ -9,6 +10,7 @@ interface Props {
 }
 
 const { title, description = 'Geométrica S.A. | Soluciones arquitectónicas y constructivas en Ecuador.' } = Astro.props;
+const isIndustrial = Astro.url.pathname.startsWith('/industrial/');
 ---
 <!doctype html>
 <html lang="es">
@@ -23,7 +25,7 @@ const { title, description = 'Geométrica S.A. | Soluciones arquitectónicas y c
     <title>{title} | Geométrica</title>
     <link rel="icon" type="image/png" href="/images/logo-corporativo.png" />
   </head>
-  <body>
+  <body class={isIndustrial ? 'industrial-page' : undefined}>
     <a class="skip-link" href="#contenido">Ir al contenido</a>
     <Header />
     <main id="contenido"><slot /></main>

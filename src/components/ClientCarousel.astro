@@ -1,0 +1,27 @@
+---
+import { clientLogos } from '../data/clientLogos';
+const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
+---
+<section class="clients-showcase" id="clientes" aria-labelledby="clients-heading">
+  <div class="page-width clients-showcase-heading">
+    <p class="eyebrow">Clientes / Geométrica</p>
+    <h2 id="clients-heading">Nuestros clientes,<br /><em>nuestra mejor carta de presentación.</em></h2>
+    <p>Una selección de quienes han confiado en nuestro trabajo. El portafolio reúne proyectos de distintas escalas y sectores.</p>
+  </div>
+  <svg class="logo-filter-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="client-logo-ink" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 -.81 0 0 1.05  0 -.766 0 0 1.037  0 -.724 0 0 1.004  0 0 0 1 0" />
+    </filter>
+  </svg>
+  <div class="clients-viewport" aria-label="Logos de clientes incluidos en el portafolio fotográfico">
+    <div class="clients-track">
+      <div class="clients-set">
+        {clientLogos.map((client) => <a class="client-moving-logo" href={portfolioUrl} target="_blank" rel="noopener noreferrer" aria-label={`Abrir el portafolio. Cliente: ${client.name}`} title={client.name}><img src={`/client-logos/${client.file}.png`} alt={client.name} width="574" height="418" loading="lazy" /></a>)}
+      </div>
+      <div class="clients-set" aria-hidden="true" inert>
+        {clientLogos.map((client) => <span class="client-moving-logo"><img src={`/client-logos/${client.file}.png`} alt="" width="574" height="418" loading="lazy" /></span>)}
+      </div>
+    </div>
+  </div>
+  <div class="page-width clients-showcase-bottom"><span>01 — {String(clientLogos.length).padStart(2, '0')} / Clientes del portafolio</span><a class="arrow-link" href="/portafolio/">Ver portafolio <span aria-hidden="true">↗</span></a></div>
+</section>

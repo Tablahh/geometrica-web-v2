@@ -1,0 +1,107 @@
+/* Portada: clientes en una franja editorial que recorre el portafolio completo. */
+.clients-showcase{background:#f2f0e9;padding:112px 0 86px;overflow:hidden;border-bottom:1px solid #c9cbc4}
+.clients-showcase-heading{display:grid;grid-template-columns:225px minmax(0,1fr) minmax(200px,310px);gap:35px;align-items:end;margin-bottom:70px}
+.clients-showcase-heading .eyebrow{align-self:start;padding-top:12px}
+.clients-showcase-heading h2{font-size:clamp(46px,5.1vw,82px);line-height:1.04;letter-spacing:-.063em;font-weight:500;max-width:1000px}
+.clients-showcase-heading h2 em{font-family:Georgia,serif;font-weight:400}
+.clients-showcase-heading p:last-child{font-size:16px;line-height:1.65;color:#5a615d;max-width:310px}
+.logo-filter-defs{position:absolute;pointer-events:none}
+.clients-viewport{overflow:hidden;border-block:1px solid #b9beb8;position:relative}
+.clients-viewport:before,.clients-viewport:after{content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none}
+.clients-viewport:before{left:0;background:linear-gradient(90deg,#f2f0e9,transparent)}
+.clients-viewport:after{right:0;background:linear-gradient(270deg,#f2f0e9,transparent)}
+.clients-track{display:flex;width:max-content;animation:client-scroll 120s linear infinite}
+.clients-viewport:hover .clients-track,.clients-viewport:focus-within .clients-track{animation-play-state:paused}
+.clients-set{display:flex;flex:none}
+.client-moving-logo{width:236px;height:146px;display:grid;place-items:center;flex:none;border-right:1px solid #c8ccc5;padding:16px 28px;transition:background .25s ease}
+.client-moving-logo:hover,.client-moving-logo:focus-visible{background:#f2f0e9}
+.client-moving-logo img{width:100%;height:100%;object-fit:contain;filter:url(#client-logo-ink);opacity:.88;transition:opacity .25s,transform .25s}
+.client-moving-logo:hover img,.client-moving-logo:focus-visible img{opacity:1;transform:scale(1.06)}
+.client-moving-logo:focus-visible{outline:2px solid #be2029;outline-offset:-3px}
+.clients-showcase-bottom{display:flex;justify-content:space-between;align-items:end;gap:28px;padding-top:33px}
+.clients-showcase-bottom>span{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#68716a}
+.clients-showcase-bottom .arrow-link{font-size:14px}
+@keyframes client-scroll{to{transform:translateX(-50%)}}
+
+/* Geométrica Industrial tiene una identidad cromática y una narrativa propias. */
+.industrial-page{--industrial-ink:#0d3542;--industrial-deep:#0a2732;--industrial-petrol:#0b485b;--industrial-cyan:#77a8b3}
+.industrial-page .site-header{background:var(--industrial-petrol)}
+.industrial-page .brand{width:183px;height:66px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;overflow:visible}
+.industrial-page .brand-wordmark{height:55px;object-fit:contain}
+.industrial-brand-label{display:block;color:#fff;font-size:8px;font-weight:700;letter-spacing:.41em;text-transform:uppercase;text-align:right;line-height:1;margin-top:-1px}
+.industrial-page .mobile-menu nav{background:#0b485b}
+.industrial-page .site-footer{background:#0a2632}
+.industrial-page .footer-column h3,.industrial-page .footer-map-section h3,.industrial-page .footer-intro .eyebrow{color:#9bc6cb}
+.industrial-page .whatsapp-float{box-shadow:0 7px 25px #092b3670}
+.industrial-kicker{font-size:11px;line-height:1.5;font-weight:700;letter-spacing:.19em;text-transform:uppercase;color:#36768a}
+.industrial-hero{min-height:720px;display:grid;grid-template-columns:54% 46%;background:var(--industrial-deep);color:#f3f4ef;overflow:hidden}
+.industrial-hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding:86px 7vw 38px max(38px,calc((100vw - 1440px)/2));position:relative;z-index:1}
+.industrial-hero-copy .industrial-kicker{color:#a1d1d7;margin-bottom:70px}
+.industrial-hero h1{font-size:clamp(66px,7.8vw,124px);line-height:.91;letter-spacing:-.075em;font-weight:500;margin-bottom:35px}
+.industrial-hero h1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em;color:#acd1d4}
+.industrial-hero-copy>p:not(.industrial-kicker){font-size:18px;line-height:1.6;color:#c0d4d4;max-width:510px}
+.industrial-action{display:inline-flex;align-items:center;justify-content:space-between;gap:50px;padding:18px 22px;border:1px solid #b6d8db;color:#eff5f3;font-size:14px;font-weight:700;margin-top:37px;transition:background .25s,color .25s,transform .25s}
+.industrial-action:hover{background:#d6e9e8;color:#0d3542;transform:translateY(-2px)}
+.industrial-action span{font-size:22px;font-weight:400}
+.industrial-hero-foot{margin-top:auto;padding-top:66px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#8cb2b9;white-space:nowrap}
+.industrial-hero-foot span{color:#4f8793;margin-inline:10px}
+.industrial-hero-visual{margin:0;position:relative;min-height:720px;overflow:hidden}
+.industrial-hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center 57%;filter:saturate(.7) contrast(1.05)}
+.industrial-hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a27322e,transparent 35%),linear-gradient(0deg,#0a2732ad,transparent 28%)}
+.industrial-hero-visual figcaption{position:absolute;z-index:1;bottom:34px;right:34px;text-align:right;font-size:10px;line-height:1.55;letter-spacing:.13em;text-transform:uppercase;color:#eff7f5}
+.industrial-thesis{display:grid;grid-template-columns:260px 1fr;gap:5vw;padding-block:132px 155px}
+.industrial-thesis .industrial-kicker{padding-top:18px}
+.industrial-identity-logo{width:240px;height:auto;mix-blend-mode:multiply;margin-top:85px}
+.industrial-thesis h2{font-size:clamp(54px,6.6vw,105px);max-width:960px;line-height:1.04;letter-spacing:-.07em;font-weight:500;color:#163943}
+.industrial-thesis p:last-child{font-size:19px;line-height:1.7;color:#4f5d5f;max-width:700px;margin:42px 0 0 auto}
+.industrial-sectors{background:#dbe5e4;padding:50px 0 63px;color:#174554}
+.industrial-sector-list{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border-top:1px solid #72949b}
+.industrial-sector-list span{padding:20px 28px 20px 0;margin-right:30px;border-bottom:1px solid #72949b;font-size:clamp(17px,2vw,26px);letter-spacing:-.035em}
+.industrial-process{background:#f2f2ec;padding:125px 0 150px}
+.industrial-process-heading{display:grid;grid-template-columns:260px 1fr;gap:5vw;align-items:start;margin-bottom:85px}
+.industrial-process-heading .industrial-kicker{padding-top:15px}
+.industrial-process-heading h2{font-size:clamp(49px,5.5vw,85px);line-height:1.08;letter-spacing:-.065em;font-weight:500;max-width:960px;color:#153d49}
+.industrial-process-list{border-top:1px solid #879fa0}
+.industrial-process-row{display:grid;grid-template-columns:80px minmax(280px,1fr) minmax(250px,.9fr);gap:4vw;padding:37px 0 42px;border-bottom:1px solid #879fa0}
+.industrial-process-number{font-size:12px;color:#4d8590;letter-spacing:.14em;padding-top:7px}
+.industrial-process-row h3{font-size:clamp(30px,3.4vw,52px);font-weight:500;letter-spacing:-.05em;line-height:1.09;color:#143744}
+.industrial-process-row p{font-size:16px;line-height:1.7;color:#536364;max-width:550px}
+.industrial-process-row a{display:inline-flex;gap:25px;align-items:center;border-bottom:1px solid #1b5b6a;padding-bottom:8px;margin-top:22px;font-size:13px;font-weight:700;color:#0c5265}
+.industrial-process-row a span{font-size:19px;font-weight:400}
+.industrial-process-row a:hover{color:#0983a0}
+.industrial-photo-story{display:grid;grid-template-columns:58% 42%;min-height:660px;background:#0b303d;color:#eaf2f0}
+.industrial-photo-story-image{min-height:660px;overflow:hidden}
+.industrial-photo-story-image img{width:100%;height:100%;object-fit:cover;filter:saturate(.58)}
+.industrial-photo-story-copy{display:flex;flex-direction:column;align-items:flex-start;padding:75px max(38px,calc((100vw - 1440px)/2)) 45px 6vw}
+.industrial-photo-story-copy .industrial-kicker{color:#9ac9cb;margin-bottom:80px}
+.industrial-photo-story-copy h2{font-size:clamp(50px,5.4vw,88px);line-height:1.04;letter-spacing:-.065em;font-weight:500;margin-bottom:35px}
+.industrial-photo-story-copy>p:not(.industrial-kicker){font-size:17px;line-height:1.7;color:#c2d5d5;max-width:460px}
+.industrial-photo-story-copy>span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#9ec7cb;margin-top:auto;padding-top:70px}
+.industrial-partner{background:#0b485b;color:#eff3ee;padding:130px 0 140px;position:relative;overflow:hidden}
+.industrial-partner:after{content:"";position:absolute;right:-170px;bottom:-360px;width:780px;height:780px;border:1px solid #b4d6d632;border-radius:50%;box-shadow:0 0 0 100px #b4d6d60a,0 0 0 230px #b4d6d607;pointer-events:none}
+.industrial-partner-grid{display:grid;grid-template-columns:260px 1fr;gap:5vw;position:relative;z-index:1}
+.industrial-partner .industrial-kicker{color:#afd5d6;padding-top:14px}
+.industrial-partner-name{font-family:Georgia,serif;font-style:italic;font-size:clamp(28px,3.1vw,44px);color:#b7dcdb;margin-bottom:48px}
+.industrial-partner h2{font-size:clamp(50px,6vw,93px);max-width:1050px;line-height:1.04;letter-spacing:-.068em;font-weight:500}
+.industrial-partner-grid>div>p:not(.industrial-partner-name){font-size:18px;line-height:1.7;color:#bfd9dc;max-width:640px;margin-top:36px}
+.industrial-action-outline{margin-top:48px}
+.industrial-documents{background:#dce8e7}
+.industrial-documents .industrial-kicker{color:#286477}
+.industrial-documents h2{color:#173b46}
+.industrial-documents .document-row:hover{color:#0c647a}
+
+@media(max-width:1100px){
+  .clients-showcase-heading{grid-template-columns:150px 1fr;gap:26px}.clients-showcase-heading p:last-child{grid-column:2;max-width:620px}
+  .industrial-hero-copy{padding-left:30px;padding-right:30px}.industrial-hero h1{font-size:clamp(61px,7vw,83px)}
+  .industrial-photo-story-copy{padding-right:35px}
+}
+@media(max-width:760px){
+  .clients-showcase{padding:80px 0 65px}.clients-showcase-heading{display:block;margin-bottom:43px}.clients-showcase-heading h2{font-size:clamp(43px,9vw,61px);margin-top:25px}.clients-showcase-heading p:last-child{margin-top:25px}.client-moving-logo{width:190px;height:120px;padding:12px 22px}.clients-viewport:before,.clients-viewport:after{width:25px}.clients-showcase-bottom{align-items:center}.clients-showcase-bottom>span{max-width:135px;line-height:1.5}
+  .industrial-page .brand{width:170px}.industrial-hero{display:block}.industrial-hero-copy{min-height:650px;padding:65px 18px 30px}.industrial-hero-copy .industrial-kicker{margin-bottom:65px}.industrial-hero h1{font-size:clamp(64px,13vw,90px)}.industrial-hero-visual{height:550px;min-height:0}.industrial-hero-foot{white-space:normal;line-height:1.8}
+  .industrial-thesis{display:block;padding-block:90px 100px}.industrial-identity-logo{width:215px;margin-top:35px}.industrial-thesis h2{font-size:clamp(47px,10vw,70px);margin-top:40px}.industrial-thesis p:last-child{font-size:17px;margin-top:30px}
+  .industrial-sectors{padding-block:42px}.industrial-sector-list span{font-size:19px;margin-right:18px;padding:16px 14px 16px 0}
+  .industrial-process{padding-block:90px 100px}.industrial-process-heading{display:block;margin-bottom:50px}.industrial-process-heading h2{font-size:clamp(44px,9vw,67px);margin-top:30px}.industrial-process-row{grid-template-columns:45px 1fr;gap:20px;padding:29px 0}.industrial-process-row h3{font-size:35px}.industrial-process-row>div{grid-column:2}.industrial-process-row p{font-size:15px}
+  .industrial-photo-story{display:block}.industrial-photo-story-image{height:440px;min-height:0}.industrial-photo-story-copy{min-height:560px;padding:55px 18px 35px}.industrial-photo-story-copy .industrial-kicker{margin-bottom:65px}.industrial-photo-story-copy h2{font-size:clamp(48px,10vw,68px)}
+  .industrial-partner{padding-block:90px}.industrial-partner-grid{display:block}.industrial-partner-name{margin-top:45px;margin-bottom:35px}.industrial-partner h2{font-size:clamp(46px,9vw,69px)}.industrial-partner-grid>div>p:not(.industrial-partner-name){font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){.clients-track{animation:none}.clients-viewport{overflow-x:auto}.clients-viewport:before,.clients-viewport:after{display:none}.clients-set[aria-hidden]{display:none}}

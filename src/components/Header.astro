@@ -7,11 +7,12 @@ const links = [
   { label: 'Contacto', href: '/contacto/' },
 ];
 const currentPath = Astro.url.pathname;
+const isIndustrial = currentPath.startsWith('/industrial/');
 ---
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="/" aria-label="Geométrica, inicio">
-      <svg class="brand-wordmark" viewBox="0 0 770 274" role="img" aria-label="Geométrica">
+      <svg class="brand-wordmark" viewBox="0 0 770 274" role="img" aria-label={isIndustrial ? 'Geométrica Industrial' : 'Geométrica'}>
         <defs>
           <clipPath id="logo-blocks"><rect x="11" y="13" width="227" height="248" /><rect x="249" y="13" width="507" height="248" /></clipPath>
           <filter id="white-letters" color-interpolation-filters="sRGB">
@@ -23,6 +24,7 @@ const currentPath = Astro.url.pathname;
         </defs>
         <image href="/images/logo-corporativo.png" x="0" y="0" width="770" height="274" clip-path="url(#logo-blocks)" filter="url(#white-letters)" />
       </svg>
+      {isIndustrial && <span class="industrial-brand-label">Industrial</span>}
     </a>
     <nav class="desktop-nav" aria-label="Navegación principal">
       {links.map((link) => <a href={link.href} aria-current={currentPath === link.href ? 'page' : undefined}>{link.label}</a>)}

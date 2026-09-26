@@ -123,3 +123,7 @@
 .footer-email-action:hover,.footer-email-action:focus-visible{background:#fff;color:#111a1d}
 .industrial-page .footer-email-action{border-color:#b7d9d9;color:#e5f1ef}
 .industrial-page .footer-email-action:hover,.industrial-page .footer-email-action:focus-visible{background:#d8e9e7;color:#0a2632}
+
+.image-interlude .gaes-background-video{display:block;width:100%;height:100%;object-fit:cover;object-position:center 58%;filter:grayscale(.68) brightness(.72)}
+.image-interlude-overlay{padding-top:clamp(105px,9vw,145px)}
+@media(max-width:700px){.image-interlude .gaes-background-video{object-position:58% center}}

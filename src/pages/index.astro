@@ -2,9 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import ClientCarousel from '../components/ClientCarousel.astro';
 const metrics = [
-  { value: 360, label: 'Proyectos' }, { value: 260, label: 'Remodelaciones' },
-  { value: 26700, label: 'Horas de diseño' }, { value: 2150, label: 'Muebles construidos' },
-  { value: 75, label: 'Clientes' }, { value: 23, label: 'Años desde 2003', prefix: '' },
+  { value: 432, label: 'Proyectos' }, { value: 312, label: 'Remodelaciones' },
+  { value: 32040, label: 'Horas de diseño' }, { value: 2580, label: 'Muebles construidos' },
+  { value: 90, label: 'Clientes' }, { value: 23, label: 'Años desde 2003', prefix: '' },
 ];
 const services = [
   { n: '01', title: 'Arquitectura y diseño', text: 'Espacios concebidos desde su uso, su contexto y la operación de cada cliente.' },
@@ -31,8 +31,29 @@ const services = [
       <div class="scroll-reveal"><h2>Espacios pensados para funcionar. Obras hechas para permanecer.</h2><div class="statement-bottom"><p>Desde 2003, Geométrica diseña, construye y equipa espacios para empresas en Ecuador. Nuestro trabajo se concentra en resolver cada encargo, desde el primer plano hasta el último detalle de obra.</p><a class="arrow-link" href="/nosotros/">Conoce nuestra historia <span aria-hidden="true">↗</span></a></div></div>
     </div>
   </section>
-  <section class="image-interlude" aria-label="Proyecto de Geométrica"><img src="/photos/gaes-latacunga.jpg" alt="Interior del local GAES en Latacunga" loading="lazy" /><div class="image-interlude-overlay"><span>Una idea toma forma<br />cuando se construye.</span><small>GAES / Latacunga</small></div></section>
+  <section class="image-interlude" id="gaes" aria-label="Proyecto GAES en Latacunga"><video class="gaes-background-video" muted loop playsinline preload="metadata" poster="/photos/gaes-latacunga.jpg" aria-hidden="true" tabindex="-1"><source src="/videos/gaes-latacunga.mp4" type="video/mp4" /></video><div class="image-interlude-overlay"><span>Una idea toma forma<br />cuando se construye.</span><small>GAES / Latacunga</small></div></section>
   <section class="expertise-section"><div class="page-width"><div class="section-top scroll-reveal"><p class="eyebrow">03 / Qué hacemos</p><h2>Una práctica que acompaña cada etapa.</h2></div><div class="expertise-list">{services.map((service) => <a class="expertise-row scroll-reveal" href="/servicios/"><span class="row-number">{service.n}</span><h3>{service.title}</h3><p>{service.text}</p><span class="row-arrow" aria-hidden="true">↗</span></a>)}</div><a class="arrow-link services-end-link" href="/servicios/">Todos los servicios <span aria-hidden="true">↗</span></a></div></section>
   <section class="industrial-home"><div class="industrial-home-art" aria-hidden="true"><img src="/images/plano-industrial.svg" alt="" loading="lazy" /></div><div class="page-width industrial-home-inner"><p class="eyebrow">04 / Geométrica Industrial</p><div class="industrial-home-grid"><div><h2>Cada proceso<br />necesita su<br /><em>propio espacio.</em></h2><a class="industrial-primary-link" href="/industrial/">Explorar Industrial <span aria-hidden="true">↗</span></a></div><div class="industrial-home-detail"><p>Estudiamos capacidades, recorridos y condiciones de operación antes de proyectar plantas, laboratorios y salas limpias.</p><ol><li>Prefactibilidad y requerimientos</li><li>Diseño higiénico e ingenierías</li><li>Construcción y mantenimiento</li></ol><p class="industrial-ally">Con representación de Construhigiénica en Ecuador.</p></div></div></div></section>
   <section class="process-section"><div class="page-width process-grid"><div class="process-copy scroll-reveal"><p class="eyebrow">05 / Del plano a la obra</p><h2>El dibujo es el comienzo.</h2><p>El proyecto se define en planos, detalles y decisiones que luego deben funcionar en el espacio construido.</p><a class="arrow-link" href="/portafolio/">Explorar el portafolio <span aria-hidden="true">↗</span></a></div><div class="process-drawing scroll-reveal"><img src="/images/plano-alzado.svg" alt="Dibujo lineal ilustrativo de un alzado arquitectónico" loading="lazy" /><span>Estudio de alzado</span></div></div></section>
 </Layout>
+<script>
+  const gaesVideo = document.querySelector<HTMLVideoElement>('.gaes-background-video');
+  if (gaesVideo && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    gaesVideo.muted = true;
+    const videoObserver = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && !document.hidden) {
+        void gaesVideo.play().catch(() => {});
+      } else {
+        gaesVideo.pause();
+      }
+    }, { threshold: 0.2 });
+    videoObserver.observe(gaesVideo);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) gaesVideo.pause();
+      else {
+        const bounds = gaesVideo.getBoundingClientRect();
+        if (bounds.top < window.innerHeight && bounds.bottom > 0) void gaesVideo.play().catch(() => {});
+      }
+    });
+  }
+</script>

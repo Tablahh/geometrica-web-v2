@@ -7,6 +7,11 @@ const links = [
   { label: 'Industrial', href: '/industrial/' },
   { label: 'Contacto', href: '/contacto/' },
 ];
+const legalLinks = [
+  { label: 'Tratamiento de datos', href: '/tratamiento-de-datos/' },
+  { label: 'Política de privacidad', href: '/politica-de-privacidad/' },
+  { label: 'Garantía', href: '/garantia/' },
+];
 ---
 <footer class="site-footer" id="datos-contacto">
   <div class="footer-main page-width">
@@ -31,6 +36,10 @@ const links = [
         <a class="footer-map-link" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer">Abrir en Google Maps ↗</a>
       </div>
     </div>
+    <nav class="footer-legal" aria-label="Documentos legales">
+      <h3>Información legal</h3>
+      <div>{legalLinks.map((link) => <a href={link.href}>{link.label}<span aria-hidden="true">↗</span></a>)}</div>
+    </nav>
     <div class="footer-map-section">
       <h3>Nuestra ubicación</h3>
       <a class="footer-map-frame location-panel" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer" aria-label="Abrir la ubicación de Geométrica en Google Maps">

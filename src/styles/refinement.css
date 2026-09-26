@@ -105,3 +105,15 @@
   .industrial-partner{padding-block:90px}.industrial-partner-grid{display:block}.industrial-partner-name{margin-top:45px;margin-bottom:35px}.industrial-partner h2{font-size:clamp(46px,9vw,69px)}.industrial-partner-grid>div>p:not(.industrial-partner-name){font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){.clients-track{animation:none}.clients-viewport{overflow-x:auto}.clients-viewport:before,.clients-viewport:after{display:none}.clients-set[aria-hidden]{display:none}}
+
+/* Espacios reservados para los documentos oficiales de la empresa. */
+.footer-legal{display:grid;grid-template-columns:1fr 2.1fr;gap:60px;border-top:1px solid #ffffff3b;border-bottom:1px solid #ffffff3b;padding:33px 0 42px;margin:-20px 0 80px}
+.footer-legal h3{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:#ef747a;padding-top:7px}
+.footer-legal>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.footer-legal a{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;color:#d3d9d6;font-size:16px;line-height:1.35;padding:5px 0}
+.footer-legal a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.footer-legal a span{font-size:17px}
+.industrial-page .footer-legal h3{color:#9bc6cb}
+.legal-placeholder{min-height:62vh;padding-top:clamp(90px,12vw,180px);padding-bottom:130px}
+.legal-placeholder h1{font-size:clamp(58px,8vw,126px);font-weight:500;line-height:1.05;letter-spacing:-.07em;max-width:1100px;padding-bottom:38px;border-bottom:1px solid #bcbeb7}
+@media(max-width:760px){.footer-legal{display:block;margin:0 0 65px;padding:30px 0}.footer-legal>div{grid-template-columns:1fr;gap:11px;margin-top:24px}.footer-legal a{border-top:1px solid #ffffff2a;padding:13px 0}.legal-placeholder{min-height:55vh;padding-top:90px;padding-bottom:90px}.legal-placeholder h1{font-size:clamp(48px,11vw,74px)}}

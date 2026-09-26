@@ -12,7 +12,7 @@ Para ver el código en Visual Studio Code, abre la aplicación y selecciona **Ar
 
 La web tiene portada, Nosotros, Servicios, Portafolio, Industrial y Contacto. Los siete PDF que entregaste están enlazados desde Portafolio e Industrial y se guardan en `public/docs`. La página Portafolio muestra 39 logos extraídos de las páginas 10 a 12 del portafolio fotográfico. Cada logo abre ese PDF desde su primera página.
 
-Las fotografías de los proyectos provienen de los archivos que entregaste. Sus versiones originales están en `source-assets/original-photos`; las copias ligeras que carga la web están en `public/photos`. El plano oscuro es una ilustración gráfica de la propuesta anterior y no documentación técnica de una obra.
+La foto de GAES es la única fotografía de proyecto en la portada; proviene de los archivos que entregaste. Sus versiones originales están en `source-assets/original-photos`. Los planos oscuros de la portada y las páginas interiores son ilustraciones gráficas, no documentación técnica de una obra. La sección Industrial tiene ahora mayor presencia en la portada y los textos aparecen con transiciones al desplazarse, salvo cuando el visitante haya elegido reducir el movimiento en su dispositivo.
 
 Las cinco cifras de la portada conservan el aumento aproximado del 20 % que solicitaste. Antes de publicar, conviene sustituirlas por registros confirmados de la empresa. Los documentos de sostenibilidad se ofrecen para consulta, sin afirmar en la web que exista una certificación vigente.
 

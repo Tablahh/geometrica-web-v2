@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title">
+  <title id="title">Dibujo ilustrativo de alzado arquitectónico</title>
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a3babc" stroke-opacity=".11"/></pattern></defs>
+  <rect width="1600" height="1000" fill="#172328"/><rect width="1600" height="1000" fill="url(#grid)"/>
+  <g fill="none" stroke="#d0ddda" stroke-linejoin="miter">
+    <path stroke-width="5" d="M165 250H1435V790H165Z M180 265H1420V775H180Z"/>
+    <path stroke-width="3" d="M165 320H1435M165 715H1435M415 320V715M775 320V715M1135 320V715"/>
+    <path stroke-width="2" d="M190 338H395V695H190Z M435 338H755V695H435Z M795 338H1115V695H795Z M1155 338H1410V695H1155Z"/>
+    <path stroke-width="1.5" d="M210 358H375V675H210Z M455 358H735V675H455Z M815 358H1095V675H815Z M1175 358H1390V675H1175Z"/>
+    <path stroke-width="2" d="M235 250V715M260 250V715M285 250V715M310 250V715M335 250V715M360 250V715M385 250V715M1165 250V715M1190 250V715M1215 250V715M1240 250V715M1265 250V715M1290 250V715M1315 250V715M1340 250V715M1365 250V715M1390 250V715" opacity=".45"/>
+    <path stroke-width="3" d="M525 695V465H665V695M887 695V435H1032V695M555 465V695M917 435V695"/>
+    <path d="M180 825H1420M165 846H1435M175 867H1425"/>
+  </g>
+  <g stroke="#e65a61" stroke-width="2" fill="none"><path d="M95 715H1500M85 250H1520" stroke-dasharray="14 10"/><circle cx="775" cy="715" r="8" fill="#e65a61"/></g>
+  <g stroke="#8fa9aa" stroke-width="1.5" fill="none"><path d="M165 185H1435M125 250V790M165 910H775M775 910H1435"/><path d="M165 176V194M1435 176V194M116 250H134M116 790H134M165 901V919M775 901V919M1435 901V919"/></g>
+  <g fill="#b6c9c8" font-family="Arial,sans-serif" font-size="19" letter-spacing="5"><text x="165" y="135">ALZADO / ESTUDIO DE FACHADA</text><text x="165" y="954">TRAZO ARQUITECTÓNICO</text><text x="1130" y="954">ESCALA GRÁFICA</text></g>
+</svg>

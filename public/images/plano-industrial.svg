@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title">
+  <title id="title">Esquema ilustrativo de circulación e instalaciones industriales</title>
+  <defs>
+    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#8bb3b6" stroke-opacity=".12"/></pattern>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V12" stroke="#8bb3b6" stroke-opacity=".3" stroke-width="3"/></pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#122127"/><rect width="1600" height="1000" fill="url(#grid)"/>
+  <g fill="none" stroke="#b8d1d0" stroke-linecap="square" stroke-linejoin="miter">
+    <path stroke-width="6" d="M185 145H1430V835H185Z M200 160H1415V820H200Z"/>
+    <path stroke-width="5" d="M185 475H1430M615 145V835M1050 145V835"/>
+    <path stroke-width="2" d="M630 160V460M630 490V820M1065 160V460M1065 490V820M200 490H600M630 490H1035M1065 490H1415"/>
+    <path stroke-width="3" d="M270 225H535V390H270Z M285 240H520V375H285Z M705 205H955V410H705Z M720 220H940V395H720Z M1130 205H1330V410H1130Z M1145 220H1315V395H1145Z"/>
+    <path stroke-width="3" d="M270 555H520V750H270Z M285 570H505V735H285Z M710 555H930V750H710Z M725 570H915V735H725Z M1125 555H1325V750H1125Z M1140 570H1310V735H1140Z"/>
+    <circle cx="403" cy="307" r="45"/><circle cx="830" cy="307" r="58"/><circle cx="1230" cy="307" r="45"/>
+    <circle cx="395" cy="650" r="50"/><circle cx="820" cy="650" r="48"/><circle cx="1225" cy="650" r="47"/>
+    <path stroke-width="1.5" d="M615 430A45 45 0 0 0 570 475M1050 530A55 55 0 0 1 1105 475M615 765A70 70 0 0 0 685 835"/>
+  </g>
+  <g fill="none" stroke="#e65a61" stroke-width="3" stroke-dasharray="16 12"><path d="M110 475H1480M820 95V905"/></g>
+  <g fill="#e65a61"><circle cx="615" cy="475" r="8"/><circle cx="1050" cy="475" r="8"/><circle cx="820" cy="475" r="8"/></g>
+  <g fill="none" stroke="#89a6a8" stroke-width="1.5"><path d="M185 97H1430M137 145V835M185 894H615M615 894H1050M1050 894H1430"/><path d="M185 88V106M1430 88V106M128 145H146M128 835H146M185 885V903M615 885V903M1050 885V903M1430 885V903"/></g>
+  <g fill="#a9c2c3" font-family="Arial,sans-serif" font-size="19" letter-spacing="5"><text x="185" y="67">PLANTA / PROCESO</text><text x="188" y="945">01 RECEPCIÓN</text><text x="633" y="945">02 OPERACIÓN</text><text x="1068" y="945">03 DESPACHO</text></g>
+  <g fill="url(#hatch)"><path d="M185 145H245V475H185Z M1370 475H1430V835H1370Z"/></g>
+</svg>

@@ -124,6 +124,8 @@
 .industrial-page .footer-email-action{border-color:#b7d9d9;color:#e5f1ef}
 .industrial-page .footer-email-action:hover,.industrial-page .footer-email-action:focus-visible{background:#d8e9e7;color:#0a2632}
 
-.image-interlude .gaes-background-video{display:block;width:100%;height:100%;object-fit:cover;object-position:center 58%;filter:grayscale(.68) brightness(.72)}
+.image-interlude .gaes-poster,.image-interlude .gaes-background-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.image-interlude .gaes-background-video{filter:grayscale(.68) brightness(.72);opacity:0;transition:opacity .45s ease}
+.image-interlude .gaes-background-video.is-playing{opacity:1}
 .image-interlude-overlay{padding-top:clamp(105px,9vw,145px)}
 @media(max-width:700px){.image-interlude .gaes-background-video{object-position:58% center}}

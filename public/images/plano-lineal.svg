@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" role="img" aria-labelledby="title">
+  <title id="title">Plano arquitectónico lineal ilustrativo</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7d9da5" stroke-opacity=".13" stroke-width="1"/></pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line y2="9" stroke="#a3c6c9" stroke-opacity=".2" stroke-width="2"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M7 0 0 3.5 7 7" fill="none" stroke="#a1bcc1" stroke-width="1"/></marker>
+  </defs>
+  <rect width="1400" height="760" fill="#111c22"/>
+  <rect width="1400" height="760" fill="url(#grid)"/>
+  <g fill="none" stroke="#b7d4d8" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+    <path stroke-width="5" d="M240 125H1170V625H240V125Z"/>
+    <path stroke-width="5" d="M252 137H1158V613H252V137Z"/>
+    <path d="M240 332H720M720 137V382M720 490V613M915 137V377M915 493V613M720 382H915M915 382H1158M915 493H1158M915 493V382"/>
+    <path d="M252 343H708M731 137V370M731 502V613M904 137V370M904 502V613"/>
+    <path d="M440 137V332M452 137V332M240 490H565M565 490V613M577 490V613"/>
+    <path d="M370 332V490M382 332V490M565 332V490M577 332V490"/>
+    <path d="M252 345H370M382 345H565M577 345H708"/>
+  </g>
+  <g fill="none" stroke="#b7d4d8" stroke-opacity=".84" stroke-width="1.5">
+    <path d="M370 382A50 50 0 0 0 420 332M565 420A70 70 0 0 0 635 490M720 440A50 50 0 0 1 670 490M915 433A60 60 0 0 1 855 493"/>
+    <path d="M370 382V332M565 420V490M720 440V490M915 433V493" stroke-dasharray="5 5"/>
+    <path d="M280 175H410V290H280ZM295 190H395V275H295ZM470 175H680V290H470ZM485 190H665V275H485Z" stroke-opacity=".5"/>
+    <path d="M773 175H865V265H773ZM784 186H854V254H784ZM967 180H1105V325H967ZM980 193H1092V312H980Z" stroke-opacity=".55"/>
+    <path d="M785 532H850V580H785ZM975 535H1110V580H975" stroke-opacity=".55"/>
+    <circle cx="498" cy="412" r="36" stroke-opacity=".6"/><circle cx="498" cy="412" r="29" stroke-opacity=".32"/>
+    <path d="M475 395H521M475 429H521M302 382H335V454H302ZM313 395H325V443" stroke-opacity=".5"/>
+  </g>
+  <g stroke="#829ba1" stroke-width="1" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <path d="M240 82H1170M194 125V625M240 675H720M720 675H1170"/>
+  </g>
+  <g stroke="#829ba1" stroke-width="1" fill="none">
+    <path d="M240 92V62M1170 92V62M204 125H175M204 625H175M240 645V695M720 645V695M1170 645V695"/>
+    <path d="M250 350H708M924 390H1150" stroke-dasharray="5 8" opacity=".35"/>
+  </g>
+  <g fill="url(#hatch)"><rect x="240" y="125" width="12" height="500"/><rect x="1158" y="125" width="12" height="500"/><rect x="240" y="125" width="930" height="12"/><rect x="240" y="613" width="930" height="12"/></g>
+  <g stroke="#bc3438" fill="none" stroke-width="2"><path d="M720 125V625" stroke-dasharray="16 12" opacity=".75"/><circle cx="720" cy="382" r="8"/><path d="M705 382H735M720 367V397"/></g>
+  <g fill="#a1bcc1" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" opacity=".8"><text x="632" y="73">09 · 60</text><text x="86" y="390" transform="rotate(-90 86 390)">05 · 10</text><text x="452" y="700">04 · 80</text><text x="910" y="700">04 · 80</text></g>
+</svg>

@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DocumentList from '../components/DocumentList.astro';
+import { projects } from '../data/projects';
+import { corporateDocuments } from '../data/documents';
+---
+<Layout title="Portafolio" description="Proyectos y portafolios de Geométrica Arquitectos Arquimétrica S.A.">
+  <section class="page-banner"><div class="page-width"><p class="eyebrow">Proyectos / Ecuador</p><h1>El trabajo habla<br />en cada espacio.</h1></div></section>
+  <section class="projects-section"><div class="page-width"><div class="portfolio-intro"><p class="eyebrow">Una selección fotográfica</p><p>Arquitectura, interiores y adecuaciones para espacios financieros, comerciales y de hospitalidad. Consulta los documentos completos al final de esta página.</p></div><div class="project-grid">{projects.map((project) => <article class="project-card scroll-reveal"><div class="project-image"><img src={project.image} alt={project.alt} loading="lazy" /></div><div class="project-meta"><h3>{project.name}</h3><span>{project.place}</span></div></article>)}</div></div></section>
+  <section class="documents-section"><div class="page-width"><p class="eyebrow">Documentación</p><h2>Conoce nuestro trabajo<br />con más detalle.</h2><DocumentList documents={corporateDocuments} /></div></section>
+</Layout>

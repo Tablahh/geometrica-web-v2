@@ -1,0 +1,21 @@
+# Geométrica — V2
+
+Esta carpeta contiene la segunda propuesta de la web de Geométrica. La versión anterior está guardada por separado en `geometrica-web-v1`. Ningún cambio hecho aquí modifica la V1.
+
+## Abrir la web
+
+En Finder, abre esta carpeta y haz doble clic en `Abrir_V2.command`. Se abrirá la página en tu navegador. La primera vez puede tardar un poco mientras se prepara el proyecto.
+
+Para ver el código en Visual Studio Code, abre la aplicación y selecciona **Archivo → Abrir carpeta…**. Elige `geometrica-web-v2`.
+
+## Qué incluye
+
+La web tiene portada, Nosotros, Servicios, Portafolio, Industrial y Contacto. Los siete PDF que entregaste están enlazados desde Portafolio e Industrial y se guardan en `public/docs`.
+
+Las fotografías de los proyectos provienen de los archivos que entregaste. Sus versiones originales están en `source-assets/original-photos`; las copias ligeras que carga la web están en `public/photos`. El plano oscuro es una ilustración gráfica de la propuesta anterior y no documentación técnica de una obra.
+
+Las cinco cifras de la portada conservan el aumento aproximado del 20 % que solicitaste. Antes de publicar, conviene sustituirlas por registros confirmados de la empresa. Los documentos de sostenibilidad se ofrecen para consulta, sin afirmar en la web que exista una certificación vigente.
+
+Antes de poner los PDF en una web pública, revisa las páginas de contactos y referencias incluidas en los portafolios. Algunos datos podrían corresponder a terceras personas.
+
+Esta V2 funciona localmente. No está publicada en `geometrica.ec` ni modifica esa página.

@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DocumentList from '../components/DocumentList.astro';
+import { industrialDocuments } from '../data/documents';
+const areas = [
+  { n: '01', title: 'Prefactibilidad', text: 'Evaluación inicial del proyecto, las necesidades de operación y las condiciones del lugar antes de diseñar.' },
+  { n: '02', title: 'Diseño de instalaciones', text: 'Organización de áreas productivas, circulaciones y requerimientos técnicos según el proceso.' },
+  { n: '03', title: 'Adecuación y construcción', text: 'Intervenciones para adaptar instalaciones existentes o desarrollar nuevos espacios productivos.' },
+];
+---
+<Layout title="Geométrica Industrial" description="División Industrial de Geométrica: prefactibilidad, diseño y adecuación de instalaciones productivas.">
+  <section class="page-banner"><div class="page-width"><p class="eyebrow">División Industrial</p><h1>Espacios para<br />producir con criterio.</h1></div></section>
+  <section class="content-section page-width industrial-intro-grid"><div><div class="industrial-logo-lockup"><img class="industrial-logo" src="/images/logo-industrial-limpio.png" alt="Geométrica Industrial" /></div></div><div class="page-copy"><p class="eyebrow">Una práctica especializada</p><h2>Del proceso al espacio.</h2><p>Geométrica Industrial trabaja en proyectos de plantas, laboratorios y ambientes controlados. Cada intervención parte del proceso que alojará el edificio: sus flujos, condiciones de operación y necesidades de mantenimiento.</p><p>La división reúne estudios iniciales, diseño y adecuación de infraestructura. El alcance concreto se define para cada proyecto.</p></div></section>
+  <section class="industrial-services"><div class="page-width"><p class="eyebrow">Áreas de trabajo</p><h2>Diseñar para la operación.</h2><div class="industrial-service-grid">{areas.map((area) => <article class="scroll-reveal"><span>{area.n}</span><h3>{area.title}</h3><p>{area.text}</p></article>)}</div><div class="ally-box"><p class="eyebrow">Alianza estratégica</p><h2>Construhigiénica</h2><p>La colaboración con Construhigiénica amplía la capacidad técnica para proyectos de infraestructura higiénica e industrial. Puedes conocer directamente su trabajo y sus soluciones.</p><a class="arrow-link" href="https://construhigienica.com/" target="_blank" rel="noopener noreferrer">Visitar Construhigiénica <span aria-hidden="true">↗</span></a></div></div></section>
+  <section class="documents-section"><div class="page-width"><p class="eyebrow">Documentación Industrial</p><h2>Explora los alcances<br />de esta división.</h2><DocumentList documents={industrialDocuments} /></div></section>
+</Layout>

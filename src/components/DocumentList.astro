@@ -1,0 +1,6 @@
+---
+interface DocumentItem { title: string; kind: string; href: string }
+interface Props { documents: DocumentItem[] }
+const { documents } = Astro.props;
+---
+<div class="document-list">{documents.map((document, index) => <a class="document-row" href={document.href} target="_blank" rel="noopener noreferrer"><span>{String(index + 1).padStart(2, '0')}</span><strong>{document.title}</strong><span>{document.kind} / PDF</span><span aria-hidden="true">↗</span></a>)}</div>

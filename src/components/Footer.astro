@@ -1,0 +1,48 @@
+---
+import { contact } from '../data/contact';
+const links = [
+  { label: 'Nosotros', href: '/nosotros/' },
+  { label: 'Servicios', href: '/servicios/' },
+  { label: 'Portafolio', href: '/portafolio/' },
+  { label: 'Industrial', href: '/industrial/' },
+  { label: 'Contacto', href: '/contacto/' },
+];
+---
+<footer class="site-footer" id="datos-contacto">
+  <div class="footer-main page-width">
+    <div class="footer-intro">
+      <p class="eyebrow">Geométrica</p>
+      <h2>Hablemos de tu proyecto.</h2>
+    </div>
+    <div class="footer-grid">
+      <nav class="footer-column" aria-label="Navegación del pie de página">
+        <h3>Navegación</h3>
+        {links.map((link) => <a href={link.href}>{link.label}</a>)}
+      </nav>
+      <div class="footer-column">
+        <h3>Contacto</h3>
+        <a href={contact.mobile.href}>{contact.mobile.label}</a>
+        <a href={contact.phone.href}>{contact.phone.label}</a>
+        {contact.emails.map((email) => <a href={'mailto:' + email}>{email}</a>)}
+      </div>
+      <div class="footer-column">
+        <h3>Dirección</h3>
+        <p>{contact.address}<br />{contact.city}</p>
+        <a class="footer-map-link" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer">Abrir en Google Maps ↗</a>
+      </div>
+    </div>
+    <div class="footer-map-section">
+      <h3>Nuestra ubicación</h3>
+      <a class="footer-map-frame location-panel" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer" aria-label="Abrir la ubicación de Geométrica en Google Maps">
+        <span class="location-grid" aria-hidden="true"></span>
+        <span class="location-pin" aria-hidden="true"></span>
+        <span class="location-address"><small>Quito / Ecuador</small><strong>{contact.address}</strong><span>Abrir ubicación en Google Maps ↗</span></span>
+        <span class="location-coordinates">00°08′30″ S&nbsp;&nbsp; 78°28′18″ O</span>
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom page-width">
+    <span>© 2026 Geometrica Arquitectos Arquimetrica S.A. Todos los derechos reservados.</span>
+    <a href="/">Volver al inicio ↑</a>
+  </div>
+</footer>

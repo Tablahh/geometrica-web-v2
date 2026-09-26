@@ -10,7 +10,7 @@ Para ver el código en Visual Studio Code, abre la aplicación y selecciona **Ar
 
 ## Qué incluye
 
-La web tiene portada, Nosotros, Servicios, Portafolio, Industrial y Contacto. Los siete PDF que entregaste están enlazados desde Portafolio e Industrial y se guardan en `public/docs`.
+La web tiene portada, Nosotros, Servicios, Portafolio, Industrial y Contacto. Los siete PDF que entregaste están enlazados desde Portafolio e Industrial y se guardan en `public/docs`. La página Portafolio muestra 39 logos extraídos de las páginas 10 a 12 del portafolio fotográfico. Cada logo abre ese PDF desde su primera página.
 
 Las fotografías de los proyectos provienen de los archivos que entregaste. Sus versiones originales están en `source-assets/original-photos`; las copias ligeras que carga la web están en `public/photos`. El plano oscuro es una ilustración gráfica de la propuesta anterior y no documentación técnica de una obra.
 

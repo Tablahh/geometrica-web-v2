@@ -62,7 +62,7 @@ const { title, description = 'Geométrica S.A. | Soluciones arquitectónicas y c
         const planImages = Array.from(document.querySelectorAll<HTMLElement>('.plan-hero-image img, .plan-detail-band img, .industrial-home-art img, .page-banner-drawing'));
         const counters = Array.from(document.querySelectorAll<HTMLElement>('[data-count-target]'));
         const metricsGrid = document.querySelector('.metrics-grid');
-        const formatCount = (value: number) => `+${Math.round(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
+        const formatCount = (value: number, prefix: string) => `${prefix}${Math.round(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')}`;
         let displayedCountProgress = 0;
         let targetCountProgress = 0;
         let countFrame = 0;
@@ -70,7 +70,7 @@ const { title, description = 'Geométrica S.A. | Soluciones arquitectónicas y c
         const renderCounters = () => {
           for (const counter of counters) {
             const target = Number(counter.dataset.countTarget ?? 0);
-            counter.textContent = formatCount(target * displayedCountProgress);
+            counter.textContent = formatCount(target * displayedCountProgress, counter.dataset.countPrefix ?? '+');
           }
         };
         const animateCounters = (now: number) => {
@@ -86,7 +86,7 @@ const { title, description = 'Geométrica S.A. | Soluciones arquitectónicas y c
             lastCountTime = 0;
           }
         };
-        counters.forEach((counter) => { counter.textContent = '+0'; });
+        counters.forEach((counter) => { counter.textContent = `${counter.dataset.countPrefix ?? '+'}0`; });
         let scrollFrame = 0;
         const updateMotion = () => {
           const viewportHeight = window.innerHeight;

@@ -14,7 +14,7 @@ La web tiene portada, Nosotros, Servicios, Portafolio, Industrial y Contacto. Lo
 
 La foto de GAES es la única fotografía de proyecto en la portada; proviene de los archivos que entregaste. Sus versiones originales están en `source-assets/original-photos`. Los planos oscuros de la portada y las páginas interiores son ilustraciones gráficas, no documentación técnica de una obra. La sección Industrial tiene ahora mayor presencia en la portada y los textos aparecen con transiciones al desplazarse, salvo cuando el visitante haya elegido reducir el movimiento en su dispositivo.
 
-Las cinco cifras de la portada conservan el aumento aproximado del 20 % que solicitaste. Antes de publicar, conviene sustituirlas por registros confirmados de la empresa. Los documentos de sostenibilidad se ofrecen para consulta, sin afirmar en la web que exista una certificación vigente.
+Las cinco cifras de actividad de la portada conservan el aumento aproximado del 20 % que solicitaste. Se añadió una sexta cifra: 23 años desde 2003, calculada para 2026. Antes de publicar, conviene sustituir las cifras de actividad por registros confirmados de la empresa. Los documentos de sostenibilidad se ofrecen para consulta, sin afirmar en la web que exista una certificación vigente.
 
 Antes de poner los PDF en una web pública, revisa las páginas de contactos y referencias incluidas en los portafolios. Algunos datos podrían corresponder a terceras personas.
 

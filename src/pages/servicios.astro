@@ -3,15 +3,98 @@ import Layout from '../layouts/Layout.astro';
 import { corporateDocuments } from '../data/documents';
 const sustainableDocument = corporateDocuments.find((document) => document.kind === 'Materiales');
 const services = [
-  { title: 'Arquitectura y planificación', items: ['Levantamientos planimétricos', 'Diseño arquitectónico e interiorismo', 'Ampliaciones y modificaciones', 'Administración y fiscalización de obra'] },
-  { title: 'Construcción y remodelación', items: ['Obra civil', 'Renovación de espacios comerciales y corporativos', 'Rehabilitación y mantenimiento', 'Acabados y gypsum'] },
-  { title: 'Ingenierías e instalaciones', items: ['Instalaciones eléctricas e iluminación', 'Instalaciones hidrosanitarias', 'Cableado estructurado', 'Sistemas de seguridad y prevención de incendios'] },
-  { title: 'Mobiliario y carpintería', items: ['Mobiliario a medida', 'Carpintería para oficinas y locales', 'Divisiones y equipamiento interior', 'Detalles y acabados de obra'] },
+  { title: 'Diseño y planificación', icon: 'plan', items: [
+    'Levantamientos planimétricos',
+    'Diseño y planificación de proyectos',
+    'Ampliaciones y modificaciones de inmuebles',
+    'Administración de proyectos',
+    'Fiscalización de obras',
+  ] },
+  { title: 'Ingeniería eléctrica', icon: 'electricidad', items: [
+    'Instalaciones eléctricas e iluminación',
+    'Instalaciones especiales',
+    'Instalaciones telefónicas',
+    'Sistemas de seguridad y sonido',
+    'Sistemas de prevención de incendios',
+    'Cableado estructurado',
+  ] },
+  { title: 'Remodelación y construcción', icon: 'remodelacion', items: [
+    'Diseño de interiores',
+    'Escaparatismo',
+    'Decoración',
+    'Renovación de espacios',
+    'Mantenimiento de edificios',
+    'Rehabilitación y restauración de espacios',
+    'Aislamiento ignífugo constructivo',
+  ] },
+  { title: 'Carpintería a la medida', icon: 'carpinteria', items: [
+    'Diseño, fabricación y montaje de modulares para oficinas y locales comerciales',
+    'Divisiones modulares',
+    'Gypsum y cielos falsos',
+    'Provisión y montaje de puertas cortafuegos nacionales o importadas con certificación europea',
+  ] },
 ];
 ---
-<Layout title="Servicios" description="Arquitectura, construcción, ingenierías y mobiliario para empresas en Ecuador.">
+<Layout title="Servicios" description="Diseño, planificación, remodelación, construcción, ingeniería eléctrica y carpintería a la medida en Ecuador.">
   <section class="page-banner page-banner-plan"><img class="page-banner-drawing" src="/images/real-plans/coffee-box-planta.jpg" alt="" /><div class="page-width"><p class="eyebrow">Servicios</p><h1>Del primer dibujo<br />al espacio construido.</h1></div></section>
-  <section class="content-section page-width services-content"><div class="page-copy scroll-reveal"><p class="eyebrow">Lo que hacemos</p><h2>Cada decisión forma parte del proyecto.</h2><p>Diseñamos y ejecutamos espacios para empresas. Nuestro trabajo puede abarcar una etapa concreta o acompañar el proceso completo, según el alcance de cada encargo.</p></div><div class="service-list">{services.map((service) => <section class="service-item scroll-reveal"><h2>{service.title}</h2><ul>{service.items.map((item) => <li>{item}</li>)}</ul></section>)}</div></section>
+  <section class="content-section page-width services-content" aria-labelledby="services-title">
+    <div class="page-copy scroll-reveal"><p class="eyebrow">Lo que hacemos</p><h2 id="services-title">Cada decisión forma parte del proyecto.</h2><p>Diseñamos y ejecutamos espacios para empresas. Nuestro trabajo puede abarcar una etapa concreta o acompañar el proceso completo, según las necesidades de cada proyecto.</p></div>
+    <div class="services-catalog">
+      {services.map((service, index) => (
+        <section class="service-panel scroll-reveal" aria-labelledby={`service-title-${index}`}>
+          <div class="service-panel-heading">
+            <span class="service-number">0{index + 1} / 04</span>
+            <span class="service-icon" aria-hidden="true">
+              {service.icon === 'plan' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 18h50v46H13zM23 18v17h18v12h22M23 35v29M41 47v17M47 18v14h16"/><path d="M31 43h5v5h-5zM48 39h7v7h-7zM12 12h51M12 9v6M63 9v6"/></svg>}
+              {service.icon === 'electricidad' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M45 10 27 42h15l-7 28 20-36H39l6-24Z"/><path d="M17 23h9M54 56h9"/></svg>}
+              {service.icon === 'remodelacion' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m12 39 28-23 28 23M19 34v31h42V34M31 65V45h18v20M50 23V13h10v18M15 70h50"/></svg>}
+              {service.icon === 'carpinteria' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 25h56v36H12zM16 25V15h48v10M39 25v36M12 43h27M43 43h25M19 61v7M61 61v7M26 34h6M48 34h6M26 51h6M48 51h6"/></svg>}
+            </span>
+            <h2 id={`service-title-${index}`}>{service.title}</h2>
+          </div>
+          <ul class="service-details">{service.items.map((item) => <li>{item}</li>)}</ul>
+        </section>
+      ))}
+    </div>
+  </section>
   <section class="plan-detail-band plan-detail-band-short scroll-reveal"><img src="/images/real-plans/gaes-ambato-fachada.jpg" alt="Alzado arquitectónico real sin rótulos" loading="lazy" /><div class="plan-detail-caption page-width"><span>Forma, detalle<br />y ejecución.</span></div></section>
   <section class="material-section"><div class="page-width material-grid"><p class="eyebrow">Materiales / Una línea de trabajo</p><div><h2>Una nueva vida para el plástico.</h2><p>Geométrica presenta planchas hechas con plástico PEAD reciclado para su aplicación en mobiliario, divisiones y revestimientos. El documento explica el material y el proceso propuesto.</p>{sustainableDocument && <a class="arrow-link" href={sustainableDocument.href} target="_blank" rel="noopener noreferrer">Ver la presentación del material <span aria-hidden="true">↗</span></a>}</div></div></section>
 </Layout>
+
+<style>
+  .page-banner h1{letter-spacing:0}
+  .services-content h2{letter-spacing:-.015em}
+  .services-catalog{margin-top:clamp(80px,10vw,150px);border-top:1px solid #a3aaa3}
+  .service-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(45px,7vw,120px);align-items:start;padding:clamp(54px,6.5vw,100px) 0;border-bottom:1px solid #a3aaa3}
+  .service-panel-heading{display:grid;grid-template-columns:100px minmax(0,1fr);column-gap:clamp(22px,3vw,48px);align-items:start}
+  .service-number{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.16em;color:#a72a32;margin-bottom:30px}
+  .service-icon{width:100px;height:100px;border:1px solid #bc2029;border-radius:50%;display:grid;place-items:center;color:#bc2029}
+  .service-icon svg{width:67px;height:67px}
+  .service-panel h2{font-size:clamp(30px,3.2vw,51px);line-height:1.12;letter-spacing:-.045em;font-weight:500;max-width:560px}
+  .service-details{list-style:none;margin:33px 0 0;padding:0}
+  .service-details li{position:relative;font-size:clamp(18px,1.5vw,23px);line-height:1.45;color:#36413e;padding:16px 0 16px 28px;border-bottom:1px solid #d0d4ce}
+  .service-details li:first-child{border-top:1px solid #d0d4ce}
+  .service-details li::before{content:"";position:absolute;left:0;top:29px;width:7px;height:7px;background:#bc2029;border-radius:50%}
+  .services-content>.page-copy{margin-left:0}
+  @media(max-width:900px){
+    .service-panel{gap:38px}
+    .service-panel-heading{grid-template-columns:72px minmax(0,1fr);column-gap:20px}
+    .service-icon{width:72px;height:72px}
+    .service-icon svg{width:50px;height:50px}
+    .service-panel h2{font-size:clamp(26px,3.2vw,38px)}
+  }
+  @media(max-width:700px){
+    .page-banner{min-height:420px}
+    .page-banner h1{font-size:clamp(34px,8.5vw,48px);line-height:1.08}
+    .services-catalog{margin-top:70px}
+    .service-panel{display:block;padding:55px 0 66px}
+    .service-panel-heading{grid-template-columns:68px minmax(0,1fr);column-gap:18px}
+    .service-icon{width:68px;height:68px}
+    .service-icon svg{width:48px;height:48px}
+    .service-panel h2{font-size:clamp(28px,7vw,40px)}
+    .service-number{margin-bottom:25px}
+    .service-details{margin-top:36px}
+    .service-details li{font-size:18px;line-height:1.5;padding:14px 0 14px 24px}
+    .service-details li::before{top:26px;width:6px;height:6px}
+  }
+</style>

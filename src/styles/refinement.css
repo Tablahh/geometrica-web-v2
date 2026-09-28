@@ -3,7 +3,7 @@
 .clients-showcase-heading{display:grid;grid-template-columns:225px minmax(0,1fr) minmax(200px,310px);gap:35px;align-items:end;margin-bottom:70px}
 .clients-showcase-heading .eyebrow{align-self:start;padding-top:12px}
 .clients-showcase-heading h2{font-size:clamp(46px,5.1vw,82px);line-height:1.04;letter-spacing:-.063em;font-weight:500;max-width:1000px}
-.clients-showcase-heading h2 em{font-family:Georgia,serif;font-weight:400}
+.clients-showcase-heading h2 em{font-family:'Manrope',Arial,sans-serif;font-weight:400}
 .clients-showcase-heading p:last-child{font-size:16px;line-height:1.65;color:#5a615d;max-width:310px}
 .logo-filter-defs{position:absolute;pointer-events:none}
 .clients-viewport{overflow:hidden;border-block:1px solid #b9beb8;position:relative}
@@ -42,7 +42,7 @@
 .industrial-hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding:86px 7vw 38px max(38px,calc((100vw - 1440px)/2));position:relative;z-index:1}
 .industrial-hero-copy .industrial-kicker{color:#a1d1d7;margin-bottom:70px}
 .industrial-hero h1{font-size:clamp(66px,7.8vw,124px);line-height:.91;letter-spacing:-.075em;font-weight:500;margin-bottom:35px}
-.industrial-hero h1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em;color:#acd1d4}
+.industrial-hero h1 em{font-family:'Manrope',Arial,sans-serif;font-weight:400;letter-spacing:-.075em;color:#acd1d4}
 .industrial-hero-copy>p:not(.industrial-kicker){font-size:18px;line-height:1.6;color:#c0d4d4;max-width:510px}
 .industrial-action{display:inline-flex;align-items:center;justify-content:space-between;gap:50px;padding:18px 22px;border:1px solid #b6d8db;color:#eff5f3;font-size:14px;font-weight:700;margin-top:37px;transition:background .25s,color .25s,transform .25s}
 .industrial-action:hover{background:#d6e9e8;color:#0d3542;transform:translateY(-2px)}
@@ -85,7 +85,7 @@
 .industrial-partner:after{content:"";position:absolute;right:-170px;bottom:-360px;width:780px;height:780px;border:1px solid #b4d6d632;border-radius:50%;box-shadow:0 0 0 100px #b4d6d60a,0 0 0 230px #b4d6d607;pointer-events:none}
 .industrial-partner-grid{display:grid;grid-template-columns:260px 1fr;gap:5vw;position:relative;z-index:1}
 .industrial-partner .industrial-kicker{color:#afd5d6;padding-top:14px}
-.industrial-partner-name{font-family:Georgia,serif;font-style:italic;font-size:clamp(28px,3.1vw,44px);color:#b7dcdb;margin-bottom:48px}
+.industrial-partner-name{font-family:'Manrope',Arial,sans-serif;font-style:italic;font-size:clamp(28px,3.1vw,44px);color:#b7dcdb;margin-bottom:48px}
 .industrial-partner h2{font-size:clamp(50px,6vw,93px);max-width:1050px;line-height:1.04;letter-spacing:-.068em;font-weight:500}
 .industrial-partner-grid>div>p:not(.industrial-partner-name){font-size:18px;line-height:1.7;color:#bfd9dc;max-width:640px;margin-top:36px}
 .industrial-action-outline{margin-top:48px}

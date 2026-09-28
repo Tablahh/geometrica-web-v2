@@ -8,8 +8,8 @@
 main h1,main h2,main h3,.site-footer h2,.site-footer h3,.image-interlude-overlay span,.plan-detail-caption span{text-transform:uppercase}
 main h1,main h2,main h3{overflow:visible}
 .home-hero{height:min(810px,calc(100svh - 92px))}
-.home-hero h1{font-size:clamp(54px,6.2vw,98px);line-height:1.04;letter-spacing:-.055em;max-width:100%;text-wrap:balance}
-.home-hero h1 em{font-style:normal;letter-spacing:-.065em}
+.home-hero h1{font-size:clamp(54px,6.2vw,98px);line-height:1.04;letter-spacing:-.02em;max-width:100%;text-wrap:balance}
+.home-hero h1 em{font-style:normal;letter-spacing:-.02em}
 .hero-topline,.hero-footline{font-size:13px}
 .hero-index{font-size:14px}
 .eyebrow{font-size:13px}
@@ -20,7 +20,7 @@ main h1,main h2,main h3{overflow:visible}
 .clients-showcase-heading p:last-child{font-size:18px;line-height:1.7;text-align:justify;justify-self:end}
 .expertise-row p{font-size:18px;line-height:1.65;text-align:justify;max-width:450px}
 .expertise-row:nth-child(even) p{justify-self:end}
-.image-interlude-overlay span{font-family:'DM Sans',Arial,sans-serif;font-style:normal;font-size:clamp(38px,5vw,76px);font-weight:500;letter-spacing:-.055em;max-width:850px;text-wrap:balance}
+.image-interlude-overlay span{font-family:'Manrope',Arial,sans-serif;font-style:normal;font-size:clamp(38px,5vw,76px);font-weight:500;letter-spacing:-.055em;max-width:850px;text-wrap:balance}
 .image-interlude-overlay small{font-size:13px}
 .industrial-home h2{font-size:clamp(64px,7.8vw,122px);line-height:.96;letter-spacing:-.065em}
 .industrial-home h2 em{font-style:normal}

@@ -5,6 +5,7 @@ import { contact } from '../data/contact';
 import '../styles/global.css';
 import '../styles/refinement.css';
 import '../styles/gerencia.css';
+import '../styles/ritmo.css';
 
 interface Props {
   title: string;
@@ -59,7 +60,7 @@ const isIndustrial = Astro.url.pathname.startsWith('/industrial/');
             }
           }
         }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
-        document.querySelectorAll('main h1, main h2, main h3, main p, main li, main .arrow-link, main .document-row, main .client-logo-card, main .hero-topline, main .hero-footline, main .hero-photo-credit, main .image-interlude-overlay span, main .image-interlude-overlay small, main .plan-detail-caption span, main .plan-detail-caption small, main .metric span, footer h2, footer h3, footer p, footer a').forEach((element) => {
+        document.querySelectorAll('main h1, main h2, main h3, main p, main li, main .arrow-link, main .document-row, main .client-logo-card, main .hero-topline, main .hero-footline, main .hero-photo-credit, main .image-interlude-overlay span, main .image-interlude-overlay small, main .plan-detail-caption span, main .plan-detail-caption small, main .metric span, main .about-story-index, main .contact-card a, main .industrial-sector-list span, main .industrial-process-number, main .industrial-process-row a, main .industrial-action, main .portfolio-download-link, footer h2, footer h3, footer p, footer a').forEach((element) => {
           element.classList.add('text-reveal');
           textObserver.observe(element);
         });

@@ -1,0 +1,57 @@
+/* La historia alterna el punto de entrada de cada párrafo. */
+.about-story-section{background:#f1f0eb;padding:clamp(95px,10vw,155px) 0 clamp(105px,11vw,175px)}
+.about-story-heading{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:clamp(30px,5vw,85px);align-items:start;padding-bottom:clamp(65px,8vw,120px)}
+.about-story-heading .eyebrow{padding-top:17px}
+.about-story-heading h2{max-width:980px;font-size:clamp(46px,5.6vw,90px);font-weight:500;line-height:1.06;letter-spacing:-.058em;color:#202628;text-wrap:balance}
+.about-story-row{position:relative;display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:clamp(30px,5vw,85px);align-items:start;min-height:260px;padding:44px 0 65px}
+.about-story-row::before{content:"";position:absolute;left:0;top:0;width:100%;height:1px;background:#a6ada7}
+.about-story-index{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#b92b32;padding-top:10px}
+.about-story-row p{max-width:780px;margin:0;font-size:clamp(20px,2.1vw,28px);line-height:1.58;color:#3d4744;text-align:justify;hyphens:none}
+.about-story-row .company-name{hyphens:none}
+.about-story-row:nth-child(odd) p{justify-self:end}
+.about-story-row:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(150px,220px)}
+.about-story-row:nth-child(even) .about-story-index{grid-column:2;grid-row:1;text-align:right}
+.about-story-row:nth-child(even) p{grid-column:1;grid-row:1;margin-left:clamp(0px,5vw,90px)}
+.about-story-end{display:flex;justify-content:flex-end;padding-top:30px}
+
+/* Los textos de las páginas interiores cambian de lado sin alterar su orden de lectura. */
+.services-content>.page-copy,.contact-content>.page-copy{margin-left:auto}
+.contact-banner .page-banner-drawing{inset:-12% auto auto -4%}
+.contact-banner::before{background:linear-gradient(270deg,#202628 25%,#202628e8 55%,#20262838 100%)}
+.contact-banner .page-width{text-align:right}
+.contact-banner h1{margin-left:auto}
+.services-content .service-item:nth-child(even) h2{grid-column:2;grid-row:1}
+.services-content .service-item:nth-child(even) ul{grid-column:1;grid-row:1}
+.contact-content .contact-card>div:nth-child(2){margin-top:68px}
+.client-portfolio-section .client-portfolio-intro>div{margin-top:48px}
+.documents-section:not(.industrial-documents) h2{margin-left:auto;text-align:right}
+.industrial-process-row:nth-child(even) h3{grid-column:3;grid-row:1}
+.industrial-process-row:nth-child(even)>div{grid-column:2;grid-row:1}
+
+/* Apariciones cortas y alternadas durante el desplazamiento. */
+.motion-ready .about-story-row::before{transform:scaleX(0);transform-origin:left;transition:transform .85s cubic-bezier(.2,.7,.2,1)}
+.motion-ready .about-story-row.is-visible::before{transform:scaleX(1)}
+.motion-ready .about-story-row.scroll-reveal:nth-child(odd),.motion-ready .services-content .service-item.scroll-reveal:nth-child(odd),.motion-ready .industrial-process-row.scroll-reveal:nth-child(odd){transform:translateX(36px)}
+.motion-ready .about-story-row.scroll-reveal:nth-child(even),.motion-ready .services-content .service-item.scroll-reveal:nth-child(even),.motion-ready .industrial-process-row.scroll-reveal:nth-child(even){transform:translateX(-36px)}
+.motion-ready .about-story-row.scroll-reveal.is-visible,.motion-ready .services-content .service-item.scroll-reveal.is-visible,.motion-ready .industrial-process-row.scroll-reveal.is-visible{transform:none}
+
+@media(max-width:760px){
+  .about-story-section{padding:85px 0 100px}
+  .about-story-heading{display:block;padding-bottom:58px}
+  .about-story-heading h2{font-size:clamp(42px,9vw,60px);margin-top:26px}
+  .about-story-row,.about-story-row:nth-child(even){display:block;min-height:0;padding:30px 0 44px}
+  .about-story-row .about-story-index,.about-story-row:nth-child(even) .about-story-index{display:block;text-align:left;padding:0 0 24px}
+  .about-story-row p,.about-story-row:nth-child(even) p{font-size:19px;line-height:1.7;max-width:none;margin:0;hyphens:auto}
+  .about-story-end{justify-content:flex-start}
+  .services-content>.page-copy,.contact-content>.page-copy{margin-left:0}
+  .contact-banner .page-banner-drawing{left:-35%;right:auto}
+  .contact-banner .page-width{text-align:left}
+  .contact-banner h1{margin-left:0}
+  .services-content .service-item:nth-child(even) h2,.services-content .service-item:nth-child(even) ul,.industrial-process-row:nth-child(even) h3,.industrial-process-row:nth-child(even)>div{grid-column:auto;grid-row:auto}
+  .industrial-process-row:nth-child(even)>div{grid-column:2}
+  .contact-content .contact-card>div:nth-child(2){margin-top:0}
+  .client-portfolio-section .client-portfolio-intro>div{margin-top:25px}
+  .documents-section:not(.industrial-documents) h2{margin-left:0;text-align:left}
+  .motion-ready .about-story-row.scroll-reveal:nth-child(odd),.motion-ready .about-story-row.scroll-reveal:nth-child(even),.motion-ready .services-content .service-item.scroll-reveal:nth-child(odd),.motion-ready .services-content .service-item.scroll-reveal:nth-child(even),.motion-ready .industrial-process-row.scroll-reveal:nth-child(odd),.motion-ready .industrial-process-row.scroll-reveal:nth-child(even){transform:translateY(24px)}
+  .motion-ready .about-story-row.scroll-reveal.is-visible,.motion-ready .services-content .service-item.scroll-reveal.is-visible,.motion-ready .industrial-process-row.scroll-reveal.is-visible{transform:none}
+}

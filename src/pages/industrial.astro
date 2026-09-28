@@ -26,8 +26,8 @@ const process = [
   </section>
 
   <section class="industrial-thesis page-width">
-    <div><p class="industrial-kicker">La forma sigue a la operación</p><img class="industrial-identity-logo" src="/images/logo-industrial-limpio.png" alt="Logo original de Geométrica Industrial" loading="lazy" /></div>
-    <div><h2>Una planta no se define por su fachada.</h2><p>Se define por el producto que recibe, las personas que trabajan en ella, los equipos que necesita y las condiciones que debe mantener. Con esa información trazamos áreas, circulaciones e instalaciones.</p></div>
+    <div class="scroll-reveal"><p class="industrial-kicker">La forma sigue a la operación</p><img class="industrial-identity-logo" src="/images/logo-industrial-limpio.png" alt="Logo original de Geométrica Industrial" loading="lazy" /></div>
+    <div class="scroll-reveal"><h2>Una planta no se define por su fachada.</h2><p>Se define por el producto que recibe, las personas que trabajan en ella, los equipos que necesita y las condiciones que debe mantener. Con esa información trazamos áreas, circulaciones e instalaciones.</p></div>
   </section>
 
   <section class="industrial-sectors">
@@ -36,7 +36,7 @@ const process = [
 
   <section class="industrial-process">
     <div class="page-width"><div class="industrial-process-heading"><p class="industrial-kicker">Nuestro alcance</p><h2>Del primer dato a la instalación en marcha.</h2></div>
-      <div class="industrial-process-list">{process.map((step) => <article class="industrial-process-row"><span class="industrial-process-number">{step.n}</span><h3>{step.title}</h3><div><p>{step.detail}</p><a href={step.href} target="_blank" rel="noopener noreferrer">{step.link} <span aria-hidden="true">↗</span></a></div></article>)}</div>
+      <div class="industrial-process-list">{process.map((step) => <article class="industrial-process-row scroll-reveal"><span class="industrial-process-number">{step.n}</span><h3>{step.title}</h3><div><p>{step.detail}</p><a href={step.href} target="_blank" rel="noopener noreferrer">{step.link} <span aria-hidden="true">↗</span></a></div></article>)}</div>
     </div>
   </section>
 

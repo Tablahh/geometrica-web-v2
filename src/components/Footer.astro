@@ -43,12 +43,21 @@ const legalLinks = [
     </nav>
     <div class="footer-map-section">
       <h3>Nuestra ubicación</h3>
-      <a class="footer-map-frame location-panel" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer" aria-label="Abrir la ubicación de Geométrica en Google Maps">
-        <span class="location-grid" aria-hidden="true"></span>
-        <span class="location-pin" aria-hidden="true"></span>
-        <span class="location-address"><small>Quito / Ecuador</small><strong>{contact.address}</strong><span>Abrir ubicación en Google Maps ↗</span></span>
-        <span class="location-coordinates">00°08′30″ S&nbsp;&nbsp; 78°28′18″ O</span>
-      </a>
+      <div class="footer-map-frame">
+        <div class="footer-map-fallback" aria-hidden="true">
+          <strong>Geométrica S.A.</strong>
+          <span>{contact.address}, {contact.city}</span>
+          <span>Abre la ubicación con el enlace que aparece debajo del mapa.</span>
+        </div>
+        <iframe
+          title="Ubicación de Geométrica S.A. en Google Maps"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.443218217094!2d-78.471668!3d-0.141812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d58ff92d66c7a9%3A0x6ef3814ff12f9a8d!2sGeom%C3%A9trica%20S.A.!5e1!3m2!1ses-419!2sec!4v1790604414655!5m2!1ses-419!2sec"
+          loading="eager"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <a class="footer-map-open" href={contact.mapsUrl} target="_blank" rel="noopener noreferrer">Abrir ubicación en Google Maps ↗</a>
     </div>
   </div>
   <div class="footer-bottom page-width">

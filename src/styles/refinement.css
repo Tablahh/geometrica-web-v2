@@ -124,6 +124,23 @@
 .industrial-page .footer-email-action{border-color:#b7d9d9;color:#e5f1ef}
 .industrial-page .footer-email-action:hover,.industrial-page .footer-email-action:focus-visible{background:#d8e9e7;color:#0a2632}
 
+/* Cada documento ofrece lectura y descarga como acciones distintas. */
+.document-row{grid-template-columns:80px minmax(0,1fr) 110px 145px}
+.document-row:hover{color:inherit}
+.document-row .document-number,.document-row .document-kind{font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.document-row .document-title{display:flex;align-items:center;justify-content:space-between;gap:22px;min-width:0}
+.document-row .document-title strong{font-size:clamp(20px,2.2vw,31px);font-weight:500;letter-spacing:-.03em}
+.document-row .document-title>span{font-size:23px;flex:none}
+.document-row .document-title:hover,.document-row .document-title:focus-visible{color:#bc222b}
+.document-row .document-download{display:inline-flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid currentColor;padding:10px 12px;font-size:12px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.document-row .document-download span{font-size:17px}
+.document-row .document-download:hover,.document-row .document-download:focus-visible{background:#bc222b;border-color:#bc222b;color:#fff}
+.industrial-page .document-row .document-title:hover,.industrial-page .document-row .document-title:focus-visible{color:#0c647a}
+.industrial-page .document-row .document-download:hover,.industrial-page .document-row .document-download:focus-visible{background:#0c647a;border-color:#0c647a;color:#fff}
+.portfolio-download-link{display:inline-flex;align-items:center;gap:22px;margin-top:22px;border-bottom:1px solid currentColor;padding-bottom:8px;font-size:14px;font-weight:700}
+.portfolio-download-link:hover,.portfolio-download-link:focus-visible{color:#bc222b}
+@media(max-width:700px){.document-row{grid-template-columns:30px minmax(0,1fr);gap:12px 14px}.document-row .document-kind{display:none}.document-row .document-title strong{font-size:21px}.document-row .document-download{grid-column:2;justify-self:start;margin-bottom:6px}.portfolio-download-link{margin-top:18px}}
+
 .image-interlude .gaes-poster,.image-interlude .gaes-background-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 58%}
 .image-interlude .gaes-background-video{filter:grayscale(.68) brightness(.72);opacity:0;transition:opacity .45s ease}
 .image-interlude .gaes-background-video.is-playing{opacity:1}

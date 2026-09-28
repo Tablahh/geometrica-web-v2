@@ -25,11 +25,13 @@
 
 /* Geométrica Industrial tiene una identidad cromática y una narrativa propias. */
 .industrial-page{--industrial-ink:#0d3542;--industrial-deep:#0a2732;--industrial-petrol:#0b485b;--industrial-cyan:#77a8b3}
-.industrial-page .site-header{background:var(--industrial-petrol)}
-.industrial-page .brand{width:183px;height:66px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;overflow:visible}
+.industrial-page .site-header{background:#0b485b;color:#fff}
+.industrial-page .brand{width:220px;height:84px;display:flex;flex-direction:column;justify-content:center;align-items:stretch;overflow:visible}
 .industrial-wordmark{display:block;width:100%;height:auto}
-.industrial-page .brand .industrial-wordmark{color:#acd1d4}
-.industrial-page .mobile-menu nav{background:#0b485b}
+.industrial-page .brand .industrial-wordmark{width:100%}
+.industrial-page .desktop-nav a:after{background:#fff}
+.industrial-page .mobile-menu summary span{background:#fff}
+.industrial-page .mobile-menu nav{background:#0b485b;color:#fff}
 .desktop-nav a{font-size:14px;letter-spacing:.07em}
 .mobile-menu summary{width:40px}
 .mobile-menu nav{width:240px}
@@ -54,7 +56,8 @@
 .industrial-hero-visual video{opacity:0;transition:opacity .45s ease}
 .industrial-hero-visual video.is-playing{opacity:1}
 .industrial-hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2732f2 0%,#0a2732c9 34%,#0a273258 68%,#0a273215 100%),linear-gradient(0deg,#0a2732ad,transparent 35%)}
-.industrial-hero-visual figcaption{position:absolute;z-index:1;bottom:34px;right:34px;text-align:right;font-size:10px;line-height:1.55;letter-spacing:.13em;text-transform:uppercase;color:#eff7f5}
+.industrial-hero-visual figcaption{position:absolute;z-index:1;bottom:34px;right:34px;max-width:365px;padding:18px 23px;border-left:3px solid #b7d9d9;background:#082632db;text-align:left;font-size:13px;line-height:1.5;letter-spacing:.09em;text-transform:uppercase;color:#d5e8e7}
+.industrial-hero-visual figcaption strong{display:block;margin-top:4px;font-size:clamp(19px,2vw,27px);font-weight:600;letter-spacing:.025em;color:#fff}
 .industrial-thesis{display:grid;grid-template-columns:260px 1fr;gap:5vw;padding-block:132px 155px}
 .industrial-thesis .industrial-kicker{padding-top:18px}
 .industrial-thesis .industrial-wordmark{width:240px;color:#0d3542;margin-top:85px}
@@ -104,7 +107,7 @@
 }
 @media(max-width:760px){
   .clients-showcase{padding:80px 0 65px}.clients-showcase-heading{display:block;margin-bottom:43px}.clients-showcase-heading h2{font-size:clamp(43px,9vw,61px);margin-top:25px}.clients-showcase-heading p:last-child{margin-top:25px}.client-moving-logo{width:190px;height:120px;padding:12px 22px}.clients-viewport:before,.clients-viewport:after{width:25px}.clients-showcase-bottom{align-items:center}.clients-showcase-bottom>span{max-width:135px;line-height:1.5}
-  .industrial-page .brand{width:170px}.industrial-hero{min-height:700px}.industrial-hero-copy{min-height:700px;padding:65px 18px 30px}.industrial-hero-copy .industrial-kicker{margin-bottom:65px}.industrial-hero h1{font-size:clamp(64px,13vw,90px)}.industrial-hero-visual:after{background:linear-gradient(180deg,#0a2732ed 0%,#0a2732c2 55%,#0a273278 100%)}.industrial-hero-visual figcaption{display:none}.industrial-hero-foot{white-space:normal;line-height:1.8}
+  .industrial-page .brand{width:180px;height:72px}.industrial-hero{min-height:850px}.industrial-hero-copy{min-height:850px;padding:65px 18px 150px}.industrial-hero-copy .industrial-kicker{margin-bottom:65px}.industrial-hero h1{font-size:clamp(64px,13vw,90px)}.industrial-hero-visual:after{background:linear-gradient(180deg,#0a2732ed 0%,#0a2732c2 55%,#0a273278 100%)}.industrial-hero-visual figcaption{left:18px;right:18px;bottom:20px;max-width:390px;padding:13px 17px;font-size:11px}.industrial-hero-visual figcaption strong{font-size:18px}.industrial-hero-foot{display:none}
   .industrial-thesis{display:block;padding-block:90px 100px}.industrial-thesis .industrial-wordmark{width:215px;margin-top:35px}.industrial-thesis h2{font-size:clamp(47px,10vw,70px);margin-top:40px}.industrial-thesis p:last-child{font-size:17px;margin-top:30px}
   .industrial-sectors{padding-block:42px}.industrial-sector-list span{font-size:19px;margin-right:18px;padding:16px 14px 16px 0}
   .industrial-process{padding-block:90px 100px}.industrial-process-heading{display:block;margin-bottom:50px}.industrial-process-heading h2{font-size:clamp(44px,9vw,67px);margin-top:30px}.industrial-process-row{grid-template-columns:45px 1fr;gap:20px;padding:29px 0}.industrial-process-row h3{font-size:35px}.industrial-process-row>div{grid-column:2}.industrial-process-row p{font-size:15px}

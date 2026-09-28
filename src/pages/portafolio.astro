@@ -17,6 +17,14 @@ const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
 
   <section class="client-portfolio-section">
     <div class="page-width">
+      <svg class="logo-filter-defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <filter id="portfolio-logo-red-ink" color-interpolation-filters="sRGB">
+          <feColorMatrix in="SourceGraphic" type="luminanceToAlpha" result="light-ink" />
+          <feComponentTransfer in="light-ink" result="logo-mask"><feFuncA type="linear" slope="2" intercept="-.72" /></feComponentTransfer>
+          <feFlood flood-color="#b8202a" result="brand-red" />
+          <feComposite in="brand-red" in2="logo-mask" operator="in" />
+        </filter>
+      </svg>
       <div class="client-portfolio-intro scroll-reveal">
         <p class="eyebrow">Portafolio fotográfico 2026</p>
         <div><p>Selecciona un logo para abrir nuestro portafolio desde la primera página.</p><a class="portfolio-download-link" href="/docs/fotografico-geometrica-2026.pdf" target="_blank" rel="noopener noreferrer">Ver portafolio fotográfico <span aria-hidden="true">↗</span></a></div>
@@ -33,3 +41,9 @@ const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
 
   <section class="documents-section"><div class="page-width"><p class="eyebrow">Documentación</p><h2>Descubre los proyectos<br /><span class="title-accent">de Geométrica S.A.</span></h2><DocumentList documents={corporateDocuments} /></div></section>
 </Layout>
+<style>
+  .client-portfolio-section{background:#f2f1ec}
+  .client-logo-card{background:#f6f4ef;border-color:#d9d8d1}
+  .client-logo-card img{filter:url(#portfolio-logo-red-ink)}
+  .client-logo-card:hover,.client-logo-card:focus-visible{background:#fffdfa;box-shadow:0 12px 24px #26302b13}
+</style>

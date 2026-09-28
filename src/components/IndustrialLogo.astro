@@ -5,41 +5,6 @@ interface Props {
   mode?: 'original' | 'white';
 }
 
-const { label = 'División Industrial de Geométrica S.A.', id, mode = 'original' } = Astro.props;
-const filterId = `industrial-ink-filter-${id}`;
-const maskId = `industrial-ink-mask-${id}`;
-const geoClipId = `industrial-geo-clip-${id}`;
-const whiteFilterId = `industrial-white-filter-${id}`;
-const whiteMaskId = `industrial-white-mask-${id}`;
+const { label = 'División Industrial de Geométrica S.A.', mode = 'original' } = Astro.props;
 ---
-<svg class="industrial-wordmark" viewBox="18 52 1860 640" role="img" aria-label={label} xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id={geoClipId}><rect x="35" y="68" width="567" height="610" /></clipPath>
-    <filter id={filterId} color-interpolation-filters="sRGB">
-      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -.333 -.333 -.334 0 1" />
-      <feComponentTransfer><feFuncA type="linear" slope="1.5" intercept="-.15" /></feComponentTransfer>
-    </filter>
-    <mask id={maskId} maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" mask-type="alpha">
-      <image href="/images/logo-industrial-limpio.png" width="1938" height="812" filter={`url(#${filterId})`} />
-    </mask>
-    <filter id={whiteFilterId} color-interpolation-filters="sRGB">
-      <feColorMatrix in="SourceGraphic" type="luminanceToAlpha" />
-      <feComponentTransfer><feFuncA type="linear" slope="5" intercept="-3.8" /></feComponentTransfer>
-    </filter>
-    <mask id={whiteMaskId} maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" mask-type="alpha">
-      <image href="/images/logo-industrial-limpio.png" width="1938" height="812" filter={`url(#${whiteFilterId})`} />
-    </mask>
-  </defs>
-  {mode === 'white' ? <>
-    <rect x="35" y="68" width="567" height="610" fill="#fff" mask={`url(#${whiteMaskId})`} />
-    <rect x="610" y="68" width="1250" height="610" fill="#fff" mask={`url(#${maskId})`} />
-    <rect x="35" y="68" width="567" height="610" fill="none" stroke="#fff" stroke-width="15" />
-    <rect x="615" y="68" width="1245" height="610" fill="none" stroke="#fff" stroke-width="15" />
-  </> : <>
-    <image href="/images/logo-industrial-limpio.png" width="1938" height="812" clip-path={`url(#${geoClipId})`} />
-    <rect x="610" y="68" width="1250" height="610" fill="#173f50" mask={`url(#${maskId})`} />
-    <rect x="35" y="68" width="567" height="610" fill="none" stroke="#173f50" stroke-width="12" />
-    <rect x="49" y="82" width="539" height="582" fill="none" stroke="#f2f4ef" stroke-width="9" />
-    <rect x="615" y="68" width="1245" height="610" fill="none" stroke="#173f50" stroke-width="9" />
-  </>}
-</svg>
+<img class="industrial-wordmark" src={mode === 'white' ? '/images/logo-industrial-blanco.svg' : '/images/logo-industrial-petroleo.svg'} alt={label} width="1860" height="640" />

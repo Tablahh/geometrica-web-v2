@@ -16,10 +16,10 @@ const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
   <div class="clients-viewport" aria-label="Logos de clientes incluidos en el portafolio fotográfico">
     <div class="clients-track">
       <div class="clients-set">
-        {clientLogos.map((client) => <a class="client-moving-logo" href={portfolioUrl} target="_blank" rel="noopener noreferrer" aria-label={`Abrir el portafolio. Cliente: ${client.name}`} title={client.name}><img src={`/client-logos/${client.file}.png`} alt={client.name} width="574" height="418" loading="lazy" /></a>)}
+        {clientLogos.map((client) => <a class="client-moving-logo" href={portfolioUrl} target="_blank" rel="noopener noreferrer" aria-label={`Abrir el portafolio. Cliente: ${client.name}`} title={client.name}><img src={`/client-logos/${client.file}.png`} alt={client.name} width="574" height="418" loading="eager" decoding="async" /></a>)}
       </div>
       <div class="clients-set" aria-hidden="true" inert>
-        {clientLogos.map((client) => <span class="client-moving-logo"><img src={`/client-logos/${client.file}.png`} alt="" width="574" height="418" loading="lazy" /></span>)}
+        {clientLogos.map((client) => <span class="client-moving-logo"><img src={`/client-logos/${client.file}.png`} alt="" width="574" height="418" loading="eager" decoding="async" /></span>)}
       </div>
     </div>
   </div>

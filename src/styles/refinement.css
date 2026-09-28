@@ -10,7 +10,7 @@
 .clients-viewport:before,.clients-viewport:after{content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none}
 .clients-viewport:before{left:0;background:linear-gradient(90deg,#f2f0e9,transparent)}
 .clients-viewport:after{right:0;background:linear-gradient(270deg,#f2f0e9,transparent)}
-.clients-track{display:flex;width:max-content;animation:client-scroll 120s linear infinite}
+.clients-track{display:flex;width:max-content;animation:client-scroll 75s linear infinite}
 .clients-viewport:hover .clients-track,.clients-viewport:focus-within .clients-track{animation-play-state:paused}
 .clients-set{display:flex;flex:none}
 .client-moving-logo{width:236px;height:146px;display:grid;place-items:center;flex:none;border-right:1px solid #c8ccc5;padding:16px 28px;transition:background .25s ease}
@@ -53,8 +53,7 @@
 .industrial-hero-foot span{color:#4f8793;margin-inline:10px}
 .industrial-hero-visual{margin:0;position:absolute;inset:0;overflow:hidden}
 .industrial-hero-visual img,.industrial-hero-visual video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.75) contrast(1.05)}
-.industrial-hero-visual video{opacity:0;transition:opacity .45s ease}
-.industrial-hero-visual video.is-playing{opacity:1}
+.industrial-hero-visual video{opacity:1}
 .industrial-hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2732f2 0%,#0a2732c9 34%,#0a273258 68%,#0a273215 100%),linear-gradient(0deg,#0a2732ad,transparent 35%)}
 .industrial-hero-visual figcaption{position:absolute;z-index:1;bottom:34px;right:34px;max-width:365px;padding:18px 23px;border-left:3px solid #b7d9d9;background:#082632db;text-align:left;font-size:13px;line-height:1.5;letter-spacing:.09em;text-transform:uppercase;color:#d5e8e7}
 .industrial-hero-visual figcaption strong{display:block;margin-top:4px;font-size:clamp(19px,2vw,27px);font-weight:600;letter-spacing:.025em;color:#fff}

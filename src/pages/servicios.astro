@@ -51,8 +51,9 @@ const services = [
               {service.icon === 'carpinteria' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 25h56v36H12zM16 25V15h48v10M39 25v36M12 43h27M43 43h25M19 61v7M61 61v7M26 34h6M48 34h6M26 51h6M48 51h6"/></svg>}
             </span>
             <h2 id={`service-title-${index}`}>{service.title}</h2>
+            <span class="service-watermark" aria-hidden="true">0{index + 1}</span>
           </div>
-          <ul class="service-details">{service.items.map((item) => <li>{item}</li>)}</ul>
+          <ul class="service-details">{service.items.map((item, itemIndex) => <li style={`--item-index: ${itemIndex}`}><span class="service-item-text">{item}</span></li>)}</ul>
         </section>
       ))}
     </div>
@@ -65,16 +66,25 @@ const services = [
   .page-banner h1{letter-spacing:0}
   .services-content h2{letter-spacing:-.015em}
   .services-catalog{margin-top:clamp(80px,10vw,150px);border-top:1px solid #a3aaa3}
-  .service-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(45px,7vw,120px);align-items:start;padding:clamp(54px,6.5vw,100px) 0;border-bottom:1px solid #a3aaa3}
-  .service-panel-heading{display:grid;grid-template-columns:100px minmax(0,1fr);column-gap:clamp(22px,3vw,48px);align-items:start}
+  .service-panel{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(30px,4vw,70px);align-items:start;padding:clamp(48px,5.2vw,78px) 0;border-bottom:1px solid #a3aaa3}
+  .service-panel-heading{display:grid;grid-template-columns:100px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:clamp(22px,3vw,48px);align-items:start;min-height:100%}
   .service-number{grid-column:1/-1;font-size:12px;font-weight:700;letter-spacing:.16em;color:#a72a32;margin-bottom:30px}
   .service-icon{width:100px;height:100px;border:1px solid #bc2029;border-radius:50%;display:grid;place-items:center;color:#bc2029}
   .service-icon svg{width:67px;height:67px}
   .service-panel h2{font-size:clamp(30px,3.2vw,51px);line-height:1.12;letter-spacing:-.045em;font-weight:500;max-width:560px}
-  .service-details{list-style:none;margin:33px 0 0;padding:0}
-  .service-details li{position:relative;font-size:clamp(18px,1.5vw,23px);line-height:1.45;color:#36413e;padding:16px 0 16px 28px;border-bottom:1px solid #d0d4ce}
+  .service-watermark{grid-column:1/-1;align-self:end;color:transparent;-webkit-text-stroke:1px #be202963;font-size:clamp(130px,18vw,260px);font-weight:400;letter-spacing:-.1em;line-height:.8;padding-top:70px;user-select:none}
+  .service-details{list-style:none;margin:25px 0 0;padding:0}
+  .service-details li{position:relative;font-size:clamp(25px,2.2vw,32px);line-height:1.36;color:#28332f;padding:20px 0 20px 30px;border-bottom:1px solid #d0d4ce}
   .service-details li:first-child{border-top:1px solid #d0d4ce}
-  .service-details li::before{content:"";position:absolute;left:0;top:29px;width:7px;height:7px;background:#bc2029;border-radius:50%}
+  .service-details li::before{content:"";position:absolute;left:0;top:35px;width:8px;height:8px;background:#bc2029;border-radius:50%}
+  .service-item-text{display:block}
+  :global(.motion-ready) .service-panel .service-icon{opacity:0;transform:rotate(-12deg) scale(.82);transition:opacity .65s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+  :global(.motion-ready) .service-panel.is-visible .service-icon{opacity:1;transform:none}
+  :global(.motion-ready) .service-panel .service-watermark{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1) .18s}
+  :global(.motion-ready) .service-panel.is-visible .service-watermark{opacity:1;transform:none}
+  :global(.motion-ready) .service-details li.text-reveal{opacity:1;clip-path:none;transition:none}
+  :global(.motion-ready) .service-details li .service-item-text{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--item-index) * 65ms)}
+  :global(.motion-ready) .service-details li.is-visible .service-item-text{opacity:1;transform:none}
   .services-content>.page-copy{margin-left:0}
   @media(max-width:900px){
     .service-panel{gap:38px}
@@ -89,12 +99,16 @@ const services = [
     .services-catalog{margin-top:70px}
     .service-panel{display:block;padding:55px 0 66px}
     .service-panel-heading{grid-template-columns:68px minmax(0,1fr);column-gap:18px}
+    .service-watermark{display:none}
     .service-icon{width:68px;height:68px}
     .service-icon svg{width:48px;height:48px}
     .service-panel h2{font-size:clamp(28px,7vw,40px)}
     .service-number{margin-bottom:25px}
     .service-details{margin-top:36px}
-    .service-details li{font-size:18px;line-height:1.5;padding:14px 0 14px 24px}
-    .service-details li::before{top:26px;width:6px;height:6px}
+    .service-details li{font-size:clamp(21px,5.5vw,24px);line-height:1.42;padding:17px 0 17px 26px}
+    .service-details li::before{top:30px;width:7px;height:7px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .service-panel .service-icon,.service-panel .service-watermark,.service-details li .service-item-text{opacity:1!important;transform:none!important;transition:none!important}
   }
 </style>

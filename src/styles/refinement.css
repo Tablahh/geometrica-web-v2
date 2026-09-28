@@ -30,6 +30,10 @@
 .industrial-page .brand-wordmark{height:55px;object-fit:contain}
 .industrial-brand-label{display:block;color:#fff;font-size:8px;font-weight:700;letter-spacing:.41em;text-transform:uppercase;text-align:right;line-height:1;margin-top:-1px}
 .industrial-page .mobile-menu nav{background:#0b485b}
+.desktop-nav a{font-size:14px;letter-spacing:.07em}
+.mobile-menu summary{width:40px}
+.mobile-menu nav{width:240px}
+.mobile-menu nav a{font-size:16px;line-height:1.4}
 .industrial-page .site-footer{background:#0a2632}
 .industrial-page .footer-column h3,.industrial-page .footer-map-section h3,.industrial-page .footer-intro .eyebrow{color:#9bc6cb}
 .industrial-page .whatsapp-float{box-shadow:0 7px 25px #092b3670}

@@ -1,7 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { corporateDocuments } from '../data/documents';
-const sustainableDocument = corporateDocuments.find((document) => document.kind === 'Materiales');
 const services = [
   { title: 'Diseño y planificación', accent: 'Diseño', rest: 'y planificación', icon: 'plan', items: [
     'Levantamientos planimétricos',
@@ -58,8 +56,15 @@ const services = [
       ))}
     </div>
   </section>
-  <section class="plan-detail-band plan-detail-band-short scroll-reveal"><img src="/images/real-plans/gaes-ambato-fachada.jpg" alt="Alzado arquitectónico real sin rótulos" loading="lazy" /><div class="plan-detail-caption page-width"><span>Forma, detalle<br />y ejecución.</span></div></section>
-  <section class="material-section"><div class="page-width material-grid"><p class="eyebrow">Materiales / Una línea de trabajo</p><div><h2>Una nueva vida para <span class="title-accent">el plástico.</span></h2><p>Geométrica presenta planchas hechas con plástico PEAD reciclado para su aplicación en mobiliario, divisiones y revestimientos. El documento explica el material y el proceso propuesto.</p>{sustainableDocument && <a class="arrow-link" href={sustainableDocument.href} target="_blank" rel="noopener noreferrer">Ver la presentación del material <span aria-hidden="true">↗</span></a>}</div></div></section>
+  <section class="innovation-section" aria-labelledby="innovation-title">
+    <div class="page-width">
+      <div class="innovation-heading scroll-reveal"><p class="eyebrow">Materiales / Nuevas posibilidades</p><h2 id="innovation-title">Inno<span class="title-accent">vación.</span></h2><p>Incorporamos materiales según lo que necesita cada espacio: su uso, su mantenimiento y la experiencia de quienes lo habitan.</p></div>
+      <div class="innovation-list">
+        <article class="innovation-item scroll-reveal"><span class="innovation-number">01 / MATERIAL</span><div><h3>Paneles de plástico reciclado</h3><p>Planchas de plástico PEAD reciclado que pueden utilizarse en mobiliario, divisiones y revestimientos. Su aplicación se define según las exigencias de cada proyecto.</p></div><span class="innovation-symbol" aria-hidden="true">↗</span></article>
+        <article class="innovation-item scroll-reveal"><span class="innovation-number">02 / ACÚSTICA</span><div><h3>Paneles acústicos EliAcoustic</h3><p>Contamos con paneles para paredes y techos que ayudan a reducir la reverberación y el eco. Así, oficinas y salas de reunión pueden tener mejores condiciones para conversar y trabajar.</p></div><span class="innovation-symbol" aria-hidden="true">↗</span></article>
+      </div>
+    </div>
+  </section>
 </Layout>
 
 <style>
@@ -86,6 +91,17 @@ const services = [
   :global(.motion-ready) .service-details li .service-item-text{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .75s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--item-index) * 65ms)}
   :global(.motion-ready) .service-details li.is-visible .service-item-text{opacity:1;transform:none}
   .services-content>.page-copy{margin-left:0}
+  .innovation-section{padding:clamp(85px,10vw,150px) 0;background:#e9e8e2}
+  .innovation-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.65fr);column-gap:clamp(50px,8vw,140px);align-items:end;padding-bottom:clamp(60px,7vw,105px)}
+  .innovation-heading .eyebrow{grid-column:1/-1;margin-bottom:42px}
+  .innovation-heading h2{font-size:clamp(64px,9vw,142px);line-height:.9;letter-spacing:-.065em;font-weight:500}
+  .innovation-heading>p:last-child{max-width:490px;font-size:clamp(20px,1.8vw,27px);line-height:1.5;color:#39423f}
+  .innovation-item{display:grid;grid-template-columns:155px minmax(0,1fr) 50px;gap:clamp(30px,5vw,85px);padding:clamp(35px,4.2vw,64px) 0;border-top:1px solid #a5aaa4}
+  .innovation-item:last-child{border-bottom:1px solid #a5aaa4}
+  .innovation-number{padding-top:12px;color:#ae222b;font-size:13px;font-weight:700;letter-spacing:.12em}
+  .innovation-item h3{font-size:clamp(31px,3.5vw,54px);line-height:1.08;letter-spacing:-.045em;font-weight:500}
+  .innovation-item p{max-width:820px;margin-top:22px;font-size:clamp(19px,1.65vw,25px);line-height:1.55;color:#46514c}
+  .innovation-symbol{color:#ae222b;font-size:35px;line-height:1}
   @media(max-width:900px){
     .service-panel{gap:38px}
     .service-panel-heading{grid-template-columns:72px minmax(0,1fr);column-gap:20px}
@@ -107,6 +123,15 @@ const services = [
     .service-details{margin-top:36px}
     .service-details li{font-size:clamp(21px,5.5vw,24px);line-height:1.42;padding:17px 0 17px 26px}
     .service-details li::before{top:30px;width:7px;height:7px}
+    .innovation-heading{display:block;padding-bottom:55px}
+    .innovation-heading .eyebrow{margin-bottom:32px}
+    .innovation-heading h2{font-size:clamp(58px,13vw,85px)}
+    .innovation-heading>p:last-child{margin-top:32px;font-size:20px}
+    .innovation-item{grid-template-columns:1fr 30px;gap:18px;padding:40px 0}
+    .innovation-number{grid-column:1/-1;padding:0}
+    .innovation-item h3{font-size:clamp(30px,8vw,40px)}
+    .innovation-item p{font-size:19px}
+    .innovation-symbol{font-size:29px}
   }
   @media(prefers-reduced-motion:reduce){
     .service-panel .service-icon,.service-panel .service-watermark,.service-details li .service-item-text{opacity:1!important;transform:none!important;transition:none!important}

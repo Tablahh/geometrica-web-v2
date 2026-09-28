@@ -6,11 +6,11 @@ import { corporateDocuments } from '../data/documents';
 
 const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
 ---
-<Layout title="Portafolio" description="Clientes y portafolios de Geométrica Arquitectos Arquimétrica S.A.">
+<Layout title="Portafolio" description="Clientes y portafolios de Geométrica S.A.">
   <section class="page-banner page-banner-plan">
     <img class="page-banner-drawing" src="/images/real-plans/gaes-ambato-fachada.jpg" alt="" />
     <div class="page-width">
-      <p class="eyebrow">Geométrica / Portafolio</p>
+      <p class="eyebrow">Geométrica S.A. / Portafolio</p>
       <h1>Clientes y <span class="title-accent">proyectos.</span></h1>
     </div>
   </section>
@@ -19,11 +19,11 @@ const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
     <div class="page-width">
       <div class="client-portfolio-intro scroll-reveal">
         <p class="eyebrow">Portafolio fotográfico 2026</p>
-        <div><p>Selecciona un logo para abrir nuestro portafolio desde la primera página.</p><a class="portfolio-download-link" href="/docs/fotografico-geometrica-2026.pdf" download>Descargar portafolio fotográfico <span aria-hidden="true">↓</span></a></div>
+        <div><p>Selecciona un logo para abrir nuestro portafolio desde la primera página.</p><a class="portfolio-download-link" href="/docs/fotografico-geometrica-2026.pdf" target="_blank" rel="noopener noreferrer">Ver portafolio fotográfico <span aria-hidden="true">↗</span></a></div>
       </div>
       <div class="client-logo-grid" aria-label="Clientes incluidos en el portafolio fotográfico">
         {clientLogos.map((client) => (
-          <a class="client-logo-card" href={portfolioUrl} target="_blank" rel="noopener noreferrer" aria-label={`Ver el portafolio de Geométrica desde el inicio. Cliente: ${client.name}`} title={client.name}>
+          <a class="client-logo-card" href={portfolioUrl} target="_blank" rel="noopener noreferrer" aria-label={`Ver el portafolio de Geométrica S.A. desde el inicio. Cliente: ${client.name}`} title={client.name}>
             <img src={`/client-logos/${client.file}.png`} alt={`Logo de ${client.name}`} width="574" height="418" loading="lazy" />
           </a>
         ))}
@@ -31,5 +31,5 @@ const portfolioUrl = '/docs/fotografico-geometrica-2026.pdf#page=1';
     </div>
   </section>
 
-  <section class="documents-section"><div class="page-width"><p class="eyebrow">Documentación</p><h2>Consulta los documentos<br /><span class="title-accent">de Geométrica.</span></h2><DocumentList documents={corporateDocuments} /></div></section>
+  <section class="documents-section"><div class="page-width"><p class="eyebrow">Documentación</p><h2>Descubre los proyectos<br /><span class="title-accent">de Geométrica S.A.</span></h2><DocumentList documents={corporateDocuments} /></div></section>
 </Layout>

@@ -9,7 +9,7 @@ const { documents } = Astro.props;
       <span class="document-number">{String(index + 1).padStart(2, '0')}</span>
       <a class="document-title" href={document.href} target="_blank" rel="noopener noreferrer" aria-label={`Abrir ${document.title} en otra pestaña`}><strong>{document.title}</strong><span aria-hidden="true">↗</span></a>
       <span class="document-kind">{document.kind} / PDF</span>
-      <a class="document-download" href={document.href} download aria-label={`Descargar ${document.title}`}>Descargar PDF <span aria-hidden="true">↓</span></a>
+      <a class="document-view" href={document.href} target="_blank" rel="noopener noreferrer" aria-label={`Ver ${document.title} en otra pestaña`}>Ver PDF <span aria-hidden="true">↗</span></a>
     </div>
   ))}
 </div>

@@ -23,8 +23,8 @@ main h1,main h2,main h3{overflow:visible}
 .expertise-row:nth-child(even) p{justify-self:end}
 .image-interlude-overlay span{font-family:'Manrope',Arial,sans-serif;font-style:normal;font-size:clamp(38px,5vw,76px);font-weight:500;letter-spacing:-.055em;max-width:850px;text-wrap:balance}
 .image-interlude-overlay small{font-size:13px}
-.industrial-home h2{font-size:clamp(64px,7.8vw,122px);line-height:.96;letter-spacing:-.065em}
-.industrial-home h2 em{font-style:normal}
+.industrial-home h2{font-size:clamp(64px,7.8vw,122px);line-height:.96;letter-spacing:-.02em}
+.industrial-home h2 em{font-style:normal;font-size:.84em;letter-spacing:-.02em}
 .industrial-home-detail p,.process-copy p:not(.eyebrow){font-size:20px;line-height:1.7;text-align:justify}
 .industrial-home-detail li{font-size:17px}
 .industrial-home-detail .industrial-ally{font-size:16px}

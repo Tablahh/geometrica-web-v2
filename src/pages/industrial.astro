@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import DocumentList from '../components/DocumentList.astro';
+import IndustrialLogo from '../components/IndustrialLogo.astro';
 import { industrialDocuments } from '../data/documents';
 
 const process = [
@@ -27,7 +28,7 @@ const process = [
   </section>
 
   <section class="industrial-thesis page-width">
-    <div class="scroll-reveal"><p class="industrial-kicker">La forma sigue a la operación</p><img class="industrial-identity-logo" src="/images/logo-industrial-limpio.png" alt="Logo original de Geométrica Industrial" loading="lazy" /></div>
+    <div class="scroll-reveal"><p class="industrial-kicker">La forma sigue a la operación</p><IndustrialLogo id="section" label="Logo original de Geométrica Industrial" /></div>
     <div class="scroll-reveal"><h2>Una planta no se define por su fachada.</h2><p>Se define por el producto que recibe, las personas que trabajan en ella, los equipos que necesita y las condiciones que debe mantener. Con esa información trazamos áreas, circulaciones e instalaciones.</p></div>
   </section>
 

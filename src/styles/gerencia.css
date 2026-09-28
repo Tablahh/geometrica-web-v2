@@ -3,7 +3,6 @@
 .brand{width:220px}
 .brand-wordmark{width:100%;height:auto}
 .industrial-page .brand{width:220px;height:84px}
-.industrial-page .brand-wordmark{height:68px}
 
 main h1,main h2,main h3,.site-footer h2,.site-footer h3,.image-interlude-overlay span,.plan-detail-caption span{text-transform:uppercase}
 main h1,main h2,main h3{overflow:visible}
@@ -43,6 +42,7 @@ body:not(.industrial-page) .site-footer .title-accent{color:#ed1c24}
 .clients-showcase-heading h2{letter-spacing:-.02em}
 .industrial-hero h1{font-size:clamp(62px,7vw,108px);line-height:1.06;letter-spacing:-.025em;word-spacing:.045em}
 .industrial-hero h1 em{letter-spacing:-.025em;word-spacing:.045em}
+.industrial-thesis h2{letter-spacing:-.02em}
 
 .metrics-heading h2{font-size:clamp(50px,5.7vw,88px);line-height:1.05;letter-spacing:-.055em}
 .metric{min-height:295px;padding-top:32px;padding-bottom:34px}
@@ -71,7 +71,6 @@ body:not(.industrial-page) .site-footer .title-accent{color:#ed1c24}
   .header-inner{min-height:76px}
   .brand,.industrial-page .brand{width:190px}
   .industrial-page .brand{height:72px}
-  .industrial-page .brand-wordmark{height:57px}
   .home-hero{height:calc(100svh - 76px);min-height:610px}
   .home-hero h1{font-size:clamp(31px,8vw,54px);line-height:1.08;letter-spacing:-.05em;text-wrap:initial}
   .hero-index{font-size:12px}

@@ -3,14 +3,14 @@ import Layout from '../layouts/Layout.astro';
 import { corporateDocuments } from '../data/documents';
 const sustainableDocument = corporateDocuments.find((document) => document.kind === 'Materiales');
 const services = [
-  { title: 'Diseño y planificación', icon: 'plan', items: [
+  { title: 'Diseño y planificación', accent: 'Diseño', rest: 'y planificación', icon: 'plan', items: [
     'Levantamientos planimétricos',
     'Diseño y planificación de proyectos',
     'Ampliaciones y modificaciones de inmuebles',
     'Administración de proyectos',
     'Fiscalización de obras',
   ] },
-  { title: 'Ingeniería eléctrica', icon: 'electricidad', items: [
+  { title: 'Ingeniería eléctrica', accent: 'Ingeniería', rest: 'eléctrica', icon: 'electricidad', items: [
     'Instalaciones eléctricas e iluminación',
     'Instalaciones especiales',
     'Instalaciones telefónicas',
@@ -18,7 +18,7 @@ const services = [
     'Sistemas de prevención de incendios',
     'Cableado estructurado',
   ] },
-  { title: 'Remodelación y construcción', icon: 'remodelacion', items: [
+  { title: 'Remodelación y construcción', accent: 'Remodelación', rest: 'y construcción', icon: 'remodelacion', items: [
     'Diseño de interiores',
     'Escaparatismo',
     'Decoración',
@@ -27,7 +27,7 @@ const services = [
     'Rehabilitación y restauración de espacios',
     'Aislamiento ignífugo constructivo',
   ] },
-  { title: 'Carpintería a la medida', icon: 'carpinteria', items: [
+  { title: 'Carpintería a la medida', accent: 'Carpintería', rest: 'a la medida', icon: 'carpinteria', items: [
     'Diseño, fabricación y montaje de modulares para oficinas y locales comerciales',
     'Divisiones modulares',
     'Gypsum y cielos falsos',
@@ -36,9 +36,9 @@ const services = [
 ];
 ---
 <Layout title="Servicios" description="Diseño, planificación, remodelación, construcción, ingeniería eléctrica y carpintería a la medida en Ecuador.">
-  <section class="page-banner page-banner-plan"><img class="page-banner-drawing" src="/images/real-plans/coffee-box-planta.jpg" alt="" /><div class="page-width"><p class="eyebrow">Servicios</p><h1>Del primer dibujo<br />al espacio construido.</h1></div></section>
+  <section class="page-banner page-banner-plan"><img class="page-banner-drawing" src="/images/real-plans/coffee-box-planta.jpg" alt="" /><div class="page-width"><p class="eyebrow">Servicios</p><h1>Del primer dibujo<br /><span class="title-accent">al espacio construido.</span></h1></div></section>
   <section class="content-section page-width services-content" aria-labelledby="services-title">
-    <div class="page-copy scroll-reveal"><p class="eyebrow">Lo que hacemos</p><h2 id="services-title">Cada decisión forma parte del proyecto.</h2><p>Diseñamos y ejecutamos espacios para empresas. Nuestro trabajo puede abarcar una etapa concreta o acompañar el proceso completo, según las necesidades de cada proyecto.</p></div>
+    <div class="page-copy scroll-reveal"><p class="eyebrow">Lo que hacemos</p><h2 id="services-title">Cada decisión forma parte <span class="title-accent">del proyecto.</span></h2><p>Diseñamos y ejecutamos espacios para empresas. Nuestro trabajo puede abarcar una etapa concreta o acompañar el proceso completo, según las necesidades de cada proyecto.</p></div>
     <div class="services-catalog">
       {services.map((service, index) => (
         <section class="service-panel scroll-reveal" aria-labelledby={`service-title-${index}`}>
@@ -50,7 +50,7 @@ const services = [
               {service.icon === 'remodelacion' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m12 39 28-23 28 23M19 34v31h42V34M31 65V45h18v20M50 23V13h10v18M15 70h50"/></svg>}
               {service.icon === 'carpinteria' && <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 25h56v36H12zM16 25V15h48v10M39 25v36M12 43h27M43 43h25M19 61v7M61 61v7M26 34h6M48 34h6M26 51h6M48 51h6"/></svg>}
             </span>
-            <h2 id={`service-title-${index}`}>{service.title}</h2>
+            <h2 id={`service-title-${index}`}><span class="title-accent">{service.accent}</span> {service.rest}</h2>
             <span class="service-watermark" aria-hidden="true">0{index + 1}</span>
           </div>
           <ul class="service-details">{service.items.map((item, itemIndex) => <li style={`--item-index: ${itemIndex}`}><span class="service-item-text">{item}</span></li>)}</ul>
@@ -59,7 +59,7 @@ const services = [
     </div>
   </section>
   <section class="plan-detail-band plan-detail-band-short scroll-reveal"><img src="/images/real-plans/gaes-ambato-fachada.jpg" alt="Alzado arquitectónico real sin rótulos" loading="lazy" /><div class="plan-detail-caption page-width"><span>Forma, detalle<br />y ejecución.</span></div></section>
-  <section class="material-section"><div class="page-width material-grid"><p class="eyebrow">Materiales / Una línea de trabajo</p><div><h2>Una nueva vida para el plástico.</h2><p>Geométrica presenta planchas hechas con plástico PEAD reciclado para su aplicación en mobiliario, divisiones y revestimientos. El documento explica el material y el proceso propuesto.</p>{sustainableDocument && <a class="arrow-link" href={sustainableDocument.href} target="_blank" rel="noopener noreferrer">Ver la presentación del material <span aria-hidden="true">↗</span></a>}</div></div></section>
+  <section class="material-section"><div class="page-width material-grid"><p class="eyebrow">Materiales / Una línea de trabajo</p><div><h2>Una nueva vida para <span class="title-accent">el plástico.</span></h2><p>Geométrica presenta planchas hechas con plástico PEAD reciclado para su aplicación en mobiliario, divisiones y revestimientos. El documento explica el material y el proceso propuesto.</p>{sustainableDocument && <a class="arrow-link" href={sustainableDocument.href} target="_blank" rel="noopener noreferrer">Ver la presentación del material <span aria-hidden="true">↗</span></a>}</div></div></section>
 </Layout>
 
 <style>

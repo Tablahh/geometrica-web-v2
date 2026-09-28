@@ -7,6 +7,9 @@
 
 main h1,main h2,main h3,.site-footer h2,.site-footer h3,.image-interlude-overlay span,.plan-detail-caption span{text-transform:uppercase}
 main h1,main h2,main h3{overflow:visible}
+main .title-accent{color:#be2029}
+.home-hero .hero-accent,.page-banner .title-accent,.plan-detail-caption .title-accent{color:#ed1c24}
+body:not(.industrial-page) .site-footer .title-accent{color:#ed1c24}
 .home-hero{height:min(810px,calc(100svh - 92px))}
 .home-hero h1{font-size:clamp(54px,6.2vw,98px);line-height:1.04;letter-spacing:-.02em;max-width:100%;text-wrap:balance}
 .home-hero h1 em{font-style:normal;letter-spacing:-.02em}
@@ -36,7 +39,8 @@ main h1,main h2,main h3{overflow:visible}
 .page-copy p:not(.eyebrow),.portfolio-intro p:last-child,.client-portfolio-intro p:last-child,.industrial-service-grid p,.ally-box p,.industrial-hero-copy>p:not(.industrial-kicker){font-size:19px;line-height:1.7;text-align:justify}
 .statement-bottom p,.clients-showcase-heading p:last-child,.expertise-row p,.industrial-home-detail p,.process-copy p:not(.eyebrow),.page-copy p:not(.eyebrow),.portfolio-intro p:last-child,.client-portfolio-intro p:last-child,.industrial-service-grid p,.ally-box p,.industrial-hero-copy>p:not(.industrial-kicker){hyphens:auto}
 .site-footer p:not(.eyebrow){font-size:18px;line-height:1.65}
-.page-banner h1{font-size:clamp(50px,6vw,90px);line-height:1.07}
+.page-banner h1{font-size:clamp(50px,6vw,90px);line-height:1.07;letter-spacing:-.02em}
+.clients-showcase-heading h2{letter-spacing:-.02em}
 .industrial-hero h1{font-size:clamp(62px,7vw,108px);line-height:1.02}
 
 .metrics-heading h2{font-size:clamp(50px,5.7vw,88px);line-height:1.05;letter-spacing:-.055em}

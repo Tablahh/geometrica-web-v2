@@ -14,7 +14,7 @@ body:not(.industrial-page) .site-footer .title-accent{color:#ed1c24}
 .home-hero h1 em{font-style:normal;letter-spacing:-.02em}
 .hero-topline,.hero-footline{font-size:13px}
 .hero-index{font-size:14px}
-.eyebrow{font-size:13px}
+.eyebrow{font-size:clamp(16px,1.25vw,19px);letter-spacing:.13em}
 .arrow-link{font-size:16px}
 .statement-grid h2{font-size:clamp(42px,4.6vw,76px);line-height:1.08;letter-spacing:0;text-wrap:balance}
 .statement-grid h2 .statement-accent{color:#be2029}

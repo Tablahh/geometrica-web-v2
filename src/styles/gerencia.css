@@ -28,7 +28,10 @@ main h1,main h2,main h3{overflow:visible}
 .industrial-home-detail li{font-size:17px}
 .industrial-home-detail .industrial-ally{font-size:16px}
 .process-copy p:not(.eyebrow){max-width:500px}
+.process-drawing{aspect-ratio:1.37}
+.process-drawing img{object-fit:contain;box-sizing:border-box;padding:clamp(12px,2vw,28px)}
 .process-drawing span{font-size:12px}
+.plan-detail-band img{height:100%;object-fit:contain;transform:none}
 .page-copy p:not(.eyebrow),.portfolio-intro p:last-child,.client-portfolio-intro p:last-child,.industrial-service-grid p,.ally-box p,.industrial-hero-copy>p:not(.industrial-kicker){font-size:19px;line-height:1.7;text-align:justify}
 .statement-bottom p,.clients-showcase-heading p:last-child,.expertise-row p,.industrial-home-detail p,.process-copy p:not(.eyebrow),.page-copy p:not(.eyebrow),.portfolio-intro p:last-child,.client-portfolio-intro p:last-child,.industrial-service-grid p,.ally-box p,.industrial-hero-copy>p:not(.industrial-kicker){hyphens:auto}
 .site-footer p:not(.eyebrow){font-size:18px;line-height:1.65}

@@ -47,7 +47,24 @@ const process = [
     <div class="industrial-photo-story-copy"><p class="industrial-kicker">Áreas de proceso</p><h2>Lo que no se ve también se diseña.</h2><p>Detrás de un área controlada hay decisiones sobre filtración, presión, temperatura, limpieza y mantenimiento. El diseño coordina esos sistemas con el uso diario del espacio.</p><span>02 / Portafolio Industrial</span></div>
   </section>
 
-  <section class="industrial-partner"><div class="page-width industrial-partner-grid"><p class="industrial-kicker">Representación en Ecuador</p><div><p class="industrial-partner-name">Construhigiénica</p><h2>Experiencia especializada que llega al proyecto local.</h2><p>Geométrica trabaja junto a Construhigiénica en soluciones para infraestructura higiénica y ambientes controlados. El alcance se ajusta a los requerimientos de cada operación.</p><a class="industrial-action industrial-action-outline" href="https://construhigienica.com/" target="_blank" rel="noopener noreferrer">Conocer Construhigiénica <span aria-hidden="true">↗</span></a></div></div></section>
+  <section class="industrial-partner"><div class="page-width industrial-partner-grid">
+    <div class="industrial-partner-identity">
+      <p class="industrial-kicker">Representación en Ecuador</p>
+      <svg class="industrial-partner-logo" viewBox="0 0 428 356" role="img" aria-label="Logo de Construhigiénica Colombia" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="construhigienica-mark-filter" color-interpolation-filters="sRGB">
+            <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .333 .333 .334 0 0" />
+            <feComponentTransfer><feFuncA type="linear" slope="3" intercept="-1.3" /></feComponentTransfer>
+          </filter>
+          <mask id="construhigienica-mark-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" mask-type="alpha">
+            <image href="/images/construhigienica-logo-original.png" width="428" height="356" filter="url(#construhigienica-mark-filter)" />
+          </mask>
+        </defs>
+        <rect width="428" height="356" fill="currentColor" mask="url(#construhigienica-mark-mask)" />
+      </svg>
+    </div>
+    <div class="industrial-partner-copy"><p class="industrial-partner-name">CONSTRUHIGIÉNICA</p><h2>Experiencia especializada que llega al proyecto local.</h2><p>Geométrica trabaja junto a Construhigiénica en soluciones para infraestructura higiénica y ambientes controlados. El alcance se ajusta a los requerimientos de cada operación.</p><a class="industrial-action industrial-action-outline" href="https://construhigienica.com/" target="_blank" rel="noopener noreferrer">Conocer Construhigiénica <span aria-hidden="true">↗</span></a></div>
+  </div></section>
 
   <section class="documents-section industrial-documents"><div class="page-width"><p class="industrial-kicker">Documentación Industrial</p><h2>El detalle está<br />en los documentos.</h2><DocumentList documents={industrialDocuments} /></div></section>
 </Layout>

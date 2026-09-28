@@ -8,6 +8,7 @@ const links = [
 ];
 const currentPath = Astro.url.pathname;
 const isIndustrial = currentPath.startsWith('/industrial/');
+const brandColor = isIndustrial ? '#acd1d4' : '#fff';
 ---
 <header class="site-header">
   <div class="header-inner">
@@ -15,16 +16,16 @@ const isIndustrial = currentPath.startsWith('/industrial/');
       <svg class="brand-wordmark" viewBox="0 0 770 274" role="img" aria-label={isIndustrial ? 'Geométrica Industrial' : 'Geométrica'}>
         <defs>
           <clipPath id="logo-blocks"><rect x="11" y="13" width="227" height="248" /><rect x="249" y="13" width="507" height="248" /></clipPath>
-          <filter id="white-letters" color-interpolation-filters="sRGB">
+          <filter id="brand-letters" color-interpolation-filters="sRGB">
             <feColorMatrix in="SourceGraphic" type="luminanceToAlpha" result="luminance" />
             <feComponentTransfer in="luminance" result="letter-mask"><feFuncA type="linear" slope="5" intercept="-4" /></feComponentTransfer>
-            <feFlood flood-color="#fff" result="white" />
-            <feComposite in="white" in2="letter-mask" operator="in" />
+            <feFlood flood-color={brandColor} result="brand-ink" />
+            <feComposite in="brand-ink" in2="letter-mask" operator="in" />
           </filter>
         </defs>
-        <image href="/images/logo-corporativo.png" x="0" y="0" width="770" height="274" clip-path="url(#logo-blocks)" filter="url(#white-letters)" />
-        <rect x="11" y="13" width="227" height="248" fill="none" stroke="#fff" stroke-width="5" />
-        <rect x="249" y="13" width="507" height="248" fill="none" stroke="#fff" stroke-width="5" />
+        <image href="/images/logo-corporativo.png" x="0" y="0" width="770" height="274" clip-path="url(#logo-blocks)" filter="url(#brand-letters)" />
+        <rect x="11" y="13" width="227" height="248" fill="none" stroke={brandColor} stroke-width="5" />
+        <rect x="249" y="13" width="507" height="248" fill="none" stroke={brandColor} stroke-width="5" />
       </svg>
       {isIndustrial && <span class="industrial-brand-label">Industrial</span>}
     </a>

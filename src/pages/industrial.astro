@@ -20,8 +20,9 @@ const process = [
       <div class="industrial-hero-foot">Prefactibilidad <span>／</span> Diseño higiénico <span>／</span> Ejecución</div>
     </div>
     <figure class="industrial-hero-visual">
-      <img src="/industrial/circulacion-controlada.jpg" alt="Circulación y puertas técnicas de un ambiente controlado, fotografía del portafolio Industrial" fetchpriority="high" />
-      <figcaption>01 / Ambientes controlados<br />Archivo Industrial</figcaption>
+      <img src="/videos/industrial-proceso-poster.png" alt="Área industrial con equipos de proceso" fetchpriority="high" />
+      <video class="industrial-hero-video" autoplay muted loop playsinline preload="metadata" poster="/videos/industrial-proceso-poster.png" aria-hidden="true" tabindex="-1"><source src="/videos/industrial-proceso.mp4" type="video/mp4" /></video>
+      <figcaption>01 / Área de proceso<br />Geométrica Industrial</figcaption>
     </figure>
   </section>
 
@@ -49,3 +50,25 @@ const process = [
 
   <section class="documents-section industrial-documents"><div class="page-width"><p class="industrial-kicker">Documentación Industrial</p><h2>El detalle está<br />en los documentos.</h2><DocumentList documents={industrialDocuments} /></div></section>
 </Layout>
+<script>
+  const industrialVideo = document.querySelector<HTMLVideoElement>('.industrial-hero-video');
+  if (industrialVideo) {
+    industrialVideo.muted = true;
+    industrialVideo.addEventListener('playing', () => industrialVideo.classList.add('is-playing'));
+    industrialVideo.addEventListener('pause', () => industrialVideo.classList.remove('is-playing'));
+    industrialVideo.addEventListener('error', () => industrialVideo.classList.remove('is-playing'));
+    const visual = industrialVideo.closest('.industrial-hero-visual');
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && !document.hidden) void industrialVideo.play().catch(() => {});
+      else industrialVideo.pause();
+    }, { threshold: 0.15 });
+    if (visual) observer.observe(visual);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) industrialVideo.pause();
+      else {
+        const bounds = visual?.getBoundingClientRect() ?? industrialVideo.getBoundingClientRect();
+        if (bounds.top < window.innerHeight && bounds.bottom > 0) void industrialVideo.play().catch(() => {});
+      }
+    });
+  }
+</script>

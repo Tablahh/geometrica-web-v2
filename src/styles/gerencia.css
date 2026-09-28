@@ -41,7 +41,8 @@ body:not(.industrial-page) .site-footer .title-accent{color:#ed1c24}
 .site-footer p:not(.eyebrow){font-size:18px;line-height:1.65}
 .page-banner h1{font-size:clamp(50px,6vw,90px);line-height:1.07;letter-spacing:-.02em}
 .clients-showcase-heading h2{letter-spacing:-.02em}
-.industrial-hero h1{font-size:clamp(62px,7vw,108px);line-height:1.02}
+.industrial-hero h1{font-size:clamp(62px,7vw,108px);line-height:1.06;letter-spacing:-.025em;word-spacing:.045em}
+.industrial-hero h1 em{letter-spacing:-.025em;word-spacing:.045em}
 
 .metrics-heading h2{font-size:clamp(50px,5.7vw,88px);line-height:1.05;letter-spacing:-.055em}
 .metric{min-height:295px;padding-top:32px;padding-bottom:34px}

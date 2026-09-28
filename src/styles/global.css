@@ -34,6 +34,16 @@
 @media(max-width:700px){.home-hero-image.plan-hero-image img{object-position:55% center;transform:translateY(var(--image-shift,0)) scale(1.45)}.page-banner-plan{min-height:400px}.page-banner-industrial{min-height:440px}.page-banner-drawing{width:125%;right:-40%;opacity:.43}.page-banner-plan:before{background:linear-gradient(90deg,#202628ed,#202628a8 66%,#20262871)}.page-banner-industrial:before{background:linear-gradient(90deg,#122127ed,#122127a8 66%,#12212771)}.plan-detail-band,.plan-detail-band-short{height:480px;min-height:0}.plan-detail-caption{padding-block:36px}.plan-detail-caption span{font-size:52px}.industrial-home{min-height:0;padding:85px 0 95px}.industrial-home-art{inset:0 0 0 10%}.industrial-home:before{background:linear-gradient(90deg,#102027ed,#102027b8)}.industrial-home-inner>.eyebrow{margin-bottom:60px}.industrial-home-grid{display:block}.industrial-home h2{font-size:clamp(62px,13vw,87px)}.industrial-home-detail{padding-top:75px}.industrial-primary-link{gap:28px;margin-top:45px}.industrial-home-detail ol{margin-top:35px}}
 @media(prefers-reduced-motion:reduce){.home-hero-image.plan-hero-image img,.plan-detail-band img,.industrial-home-art img,.page-banner-drawing{transform:none}.motion-ready .text-reveal{opacity:1;clip-path:none;transition:none}}
 
+/* Láminas de proyectos reales, tratadas en pantalla como planos sobre fondo oscuro. */
+.home-hero-image.plan-hero-image img{filter:invert(1) grayscale(1) contrast(1.16);opacity:.66}
+.page-banner-drawing{filter:invert(1) grayscale(1) contrast(1.2);opacity:.58}
+.plan-detail-band img{filter:invert(1) grayscale(1) contrast(1.14);opacity:.73}
+.process-drawing img{filter:invert(1) grayscale(1) contrast(1.2);opacity:.8}
+.process-drawing:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101a1dd9,transparent 35%);pointer-events:none}
+.process-drawing span{z-index:1}
+.industrial-home-art img{filter:invert(1) grayscale(1) contrast(1.25);opacity:.43;object-position:70% center}
+@media(max-width:700px){.page-banner-drawing{opacity:.38}.industrial-home-art img{opacity:.28}}
+
 /* Seis cifras en dos filas completas */
 .metrics-heading{grid-template-columns:225px 1fr}.metrics-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:0}.metric{min-height:195px;padding-top:34px;padding-bottom:30px}.metric:nth-child(3n){border-right:0}.metric:nth-child(-n+3){border-bottom:1px solid #ffffff78}.metric:nth-child(4){padding-left:0}
 @media(max-width:1100px){.metrics-heading{grid-template-columns:150px 1fr}.metrics-grid{row-gap:0}.metric:nth-child(3){border-bottom:1px solid #ffffff78}}
